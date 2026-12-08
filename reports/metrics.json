@@ -1,0 +1,359 @@
+{
+  "task": "debut_solo_dev_analysis",
+  "n_raw": 2439,
+  "n_debut_devs": 1862,
+  "n_debut_all": 1862,
+  "n_filtered": 1074,
+  "min_reviews": 100,
+  "excluded_fraction": 0.42320085929108486,
+  "split_type": "time_by_release",
+  "split_sizes": {
+    "train": 644,
+    "val": 215,
+    "test": 215
+  },
+  "n_features_full": 22,
+  "n_features_selected": 10,
+  "feature_names": [
+    "n_categories",
+    "n_genres",
+    "early_access",
+    "has_age_rating",
+    "price_free",
+    "price_0-5",
+    "price_5-10",
+    "price_10-20",
+    "price_20-40",
+    "price_40+",
+    "genre_Indie",
+    "genre_Action",
+    "genre_Adventure",
+    "genre_RPG",
+    "genre_Simulation",
+    "genre_Casual",
+    "genre_Strategy",
+    "genre_Free To Play",
+    "genre_Massively Multiplayer",
+    "genre_Early Access",
+    "genre_Racing",
+    "genre_Sports"
+  ],
+  "selected_features": [
+    "n_genres",
+    "genre_Action",
+    "early_access",
+    "genre_RPG",
+    "genre_Massively Multiplayer",
+    "genre_Simulation",
+    "genre_Adventure",
+    "n_categories",
+    "genre_Casual",
+    "genre_Strategy"
+  ],
+  "top_genres": [
+    "Indie",
+    "Action",
+    "Adventure",
+    "RPG",
+    "Simulation",
+    "Casual",
+    "Strategy",
+    "Free To Play",
+    "Massively Multiplayer",
+    "Early Access",
+    "Racing",
+    "Sports"
+  ],
+  "baseline": [
+    {
+      "model": "Ridge",
+      "val_mae": 0.0780238183509979,
+      "val_rmse": 0.10813892381590363
+    },
+    {
+      "model": "Lasso",
+      "val_mae": 0.07892988178710303,
+      "val_rmse": 0.10912246189994651
+    },
+    {
+      "model": "SVR",
+      "val_mae": 0.08105053544504996,
+      "val_rmse": 0.10878380906638913
+    },
+    {
+      "model": "KNN",
+      "val_mae": 0.08351340156102276,
+      "val_rmse": 0.11436030135423818
+    },
+    {
+      "model": "RandomForest",
+      "val_mae": 0.08463930467897265,
+      "val_rmse": 0.11435426523994847
+    },
+    {
+      "model": "HistGB",
+      "val_mae": 0.0866201662160266,
+      "val_rmse": 0.11669590112939354
+    },
+    {
+      "model": "CatBoost",
+      "val_mae": 0.08673328665551187,
+      "val_rmse": 0.11569161406703563
+    },
+    {
+      "model": "LightGBM",
+      "val_mae": 0.08906791044206563,
+      "val_rmse": 0.11872662687026864
+    }
+  ],
+  "const_val_mae": 0.0900840491298455,
+  "const_test_mae": 0.08362650963686984,
+  "optuna_best_params": {
+    "catboost": {
+      "iterations": 500,
+      "depth": 4,
+      "learning_rate": 0.010665165458028359,
+      "l2_leaf_reg": 1.2104431299426297
+    },
+    "lightgbm": {
+      "n_estimators": 300,
+      "num_leaves": 52,
+      "learning_rate": 0.011235957223369281,
+      "min_child_samples": 27,
+      "subsample": 0.9408966213491641,
+      "colsample_bytree": 0.7501024853566216
+    },
+    "rf": {
+      "n_estimators": 300,
+      "max_depth": 5,
+      "min_samples_leaf": 1
+    },
+    "ridge": {
+      "alpha": 0.010177147839125957
+    },
+    "lasso": {
+      "alpha": 0.00010177147839125952
+    }
+  },
+  "best_single": "ridge",
+  "best_single_val_mae": 0.07793657427036332,
+  "selected_val_mae": 0.08277655358780242,
+  "selection_honest": true,
+  "stacking_val_mae": 0.0821411554401307,
+  "blend_val_mae": 0.08024384756384222,
+  "chosen": "single_best",
+  "test_mae": 0.07782377436010718,
+  "test_rmse": 0.10152214013468601,
+  "gain_ci_lo": -2.7545513501922476e-05,
+  "gain_ci_hi": 0.012137874190969525,
+  "interval_coverage": 0.7162790697674418,
+  "interval_width": 0.2042368225595735,
+  "interval_raw_coverage": 0.413953488372093,
+  "interval_qhat": 0.045542570352119296,
+  "shap_perm_spearman": 0.8712591756070017,
+  "shap_perm_top10_overlap": 9,
+  "shap_top10": [
+    "n_genres",
+    "genre_Action",
+    "genre_RPG",
+    "genre_Massively Multiplayer",
+    "genre_Adventure",
+    "genre_Simulation",
+    "early_access",
+    "genre_Strategy",
+    "n_categories",
+    "genre_Casual"
+  ],
+  "perm_top10": [
+    "n_genres",
+    "genre_Massively Multiplayer",
+    "genre_RPG",
+    "early_access",
+    "genre_Adventure",
+    "genre_Action",
+    "n_categories",
+    "genre_Strategy",
+    "genre_Simulation",
+    "price_5-10"
+  ],
+  "genre_effects": [
+    {
+      "genre": "Casual",
+      "n": 268,
+      "mean_positivity": 0.8824
+    },
+    {
+      "genre": "Indie",
+      "n": 679,
+      "mean_positivity": 0.8799
+    },
+    {
+      "genre": "Simulation",
+      "n": 325,
+      "mean_positivity": 0.8743
+    },
+    {
+      "genre": "Strategy",
+      "n": 229,
+      "mean_positivity": 0.8648
+    },
+    {
+      "genre": "Adventure",
+      "n": 493,
+      "mean_positivity": 0.8598
+    },
+    {
+      "genre": "Racing",
+      "n": 48,
+      "mean_positivity": 0.8595
+    },
+    {
+      "genre": "Action",
+      "n": 562,
+      "mean_positivity": 0.8566
+    },
+    {
+      "genre": "RPG",
+      "n": 319,
+      "mean_positivity": 0.8476
+    },
+    {
+      "genre": "Sports",
+      "n": 41,
+      "mean_positivity": 0.8427
+    },
+    {
+      "genre": "Early Access",
+      "n": 92,
+      "mean_positivity": 0.8289
+    },
+    {
+      "genre": "Free To Play",
+      "n": 141,
+      "mean_positivity": 0.8131
+    },
+    {
+      "genre": "Massively Multiplayer",
+      "n": 86,
+      "mean_positivity": 0.7604
+    }
+  ],
+  "genre_partial_corr": [
+    {
+      "genre": "Indie",
+      "partial_corr": 0.1635
+    },
+    {
+      "genre": "Casual",
+      "partial_corr": 0.0806
+    },
+    {
+      "genre": "Simulation",
+      "partial_corr": 0.0479
+    },
+    {
+      "genre": "Strategy",
+      "partial_corr": -0.0194
+    },
+    {
+      "genre": "Racing",
+      "partial_corr": -0.0228
+    },
+    {
+      "genre": "Sports",
+      "partial_corr": -0.0498
+    },
+    {
+      "genre": "Adventure",
+      "partial_corr": -0.0576
+    },
+    {
+      "genre": "Early Access",
+      "partial_corr": -0.1154
+    },
+    {
+      "genre": "Action",
+      "partial_corr": -0.1203
+    },
+    {
+      "genre": "RPG",
+      "partial_corr": -0.1235
+    },
+    {
+      "genre": "Free To Play",
+      "partial_corr": -0.2457
+    },
+    {
+      "genre": "Massively Multiplayer",
+      "partial_corr": -0.3286
+    }
+  ],
+  "sensitivity": {
+    "min_reviews": 30,
+    "n": 1289,
+    "test_mae": 0.09174835024278412,
+    "const_test_mae": 0.09742409457679417,
+    "genre_effects": [
+      {
+        "genre": "Casual",
+        "n": 353,
+        "mean_positivity": 0.8768
+      },
+      {
+        "genre": "Indie",
+        "n": 844,
+        "mean_positivity": 0.8681
+      },
+      {
+        "genre": "Simulation",
+        "n": 387,
+        "mean_positivity": 0.8641
+      },
+      {
+        "genre": "Strategy",
+        "n": 290,
+        "mean_positivity": 0.8569
+      },
+      {
+        "genre": "Racing",
+        "n": 54,
+        "mean_positivity": 0.8523
+      },
+      {
+        "genre": "Adventure",
+        "n": 577,
+        "mean_positivity": 0.8515
+      },
+      {
+        "genre": "Action",
+        "n": 628,
+        "mean_positivity": 0.8493
+      },
+      {
+        "genre": "RPG",
+        "n": 371,
+        "mean_positivity": 0.8378
+      },
+      {
+        "genre": "Early Access",
+        "n": 124,
+        "mean_positivity": 0.8245
+      },
+      {
+        "genre": "Sports",
+        "n": 47,
+        "mean_positivity": 0.8242
+      },
+      {
+        "genre": "Free To Play",
+        "n": 168,
+        "mean_positivity": 0.8141
+      },
+      {
+        "genre": "Massively Multiplayer",
+        "n": 94,
+        "mean_positivity": 0.7614
+      }
+    ]
+  }
+}

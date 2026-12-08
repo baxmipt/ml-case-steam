@@ -1,0 +1,13 @@
+genre,n,mean_positivity
+Casual,268,0.8824
+Indie,679,0.8799
+Simulation,325,0.8743
+Strategy,229,0.8648
+Adventure,493,0.8598
+Racing,48,0.8595
+Action,562,0.8566
+RPG,319,0.8476
+Sports,41,0.8427
+Early Access,92,0.8289
+Free To Play,141,0.8131
+Massively Multiplayer,86,0.7604

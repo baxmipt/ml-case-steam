@@ -1,0 +1,1075 @@
+appid,name,developer,price_usd,positivity,reviews,genres,n_genres,age_years,required_age,n_categories,type,early_access,has_age_rating,price_bucket
+2990,FlatOut 2,"Bugbear Entertainment, ZOOM Platform Media, Jordan Freeman Group",1.99,0.959601047753375,19852,Racing,1,19.96,0,14,game,0,0,0-5
+2600,Vampire: The Masquerade - Bloodlines,Troika Games,19.99,0.9417537870706209,14061,Action,1,19.71,17,2,game,0,1,10-20
+6910,Deus Ex: Game of the Year Edition,Ion Storm,6.99,0.9483254276268507,13914,Action,1,19.69,17,6,game,0,1,5-10
+2310,Quake,"id Software, Nightdive Studios, MachineGames",9.99,0.9656386424447261,14202,Action,1,19.35,17,14,game,0,1,5-10
+2280,DOOM + DOOM II,"id Software, Night Dive Studios, Romero Games Ltd, MachineGames",9.99,0.9678141401667181,25912,Action,1,19.35,17,21,game,0,1,5-10
+7670,BioShock,"2K Boston, 2K Australia",19.99,0.939064844798989,25322,Action|RPG,2,19.3,17,3,game,0,1,10-20
+12200,Bully: Scholarship Edition,Rockstar New England,5.24,0.842367357580498,38355,Action|Adventure,2,18.13,0,3,game,0,0,5-10
+17390,SPORE,Maxis™,19.99,0.9260216514791239,67709,Action|Adventure|Casual|RPG|Simulation|Strategy,6,17.97,0,3,game,0,0,10-20
+17470,Dead Space (2008),EA Redwood Shores,19.99,0.9247841105354059,23160,Action|Adventure,2,17.91,0,7,game,0,0,10-20
+10150,Prototype,Radical Entertainment,19.99,0.802265625,12800,Action|Adventure,2,17.49,17,2,game,0,1,10-20
+6000,STAR WARS Republic Commando,LucasArts,9.99,0.9554984444745029,14786,Action,1,17.42,0,7,game,0,0,5-10
+6060,"STAR WARS Battlefront II (Classic, 2005)",Pandemic Studios,9.99,0.9443668178593693,46519,Action,1,17.42,0,6,game,0,0,5-10
+38410,Fallout 2: A Post Nuclear Role Playing Game,Black Isle Studios,9.99,0.9385470877593213,14027,RPG,1,17.3,16,3,game,0,1,5-10
+32370,STAR WARS Knights of the Old Republic,"BioWare, Aspyr (Mac)",9.99,0.9095585679527285,28770,Adventure|RPG,2,17.25,0,3,game,0,0,5-10
+6020,STAR WARS Jedi Knight - Jedi Academy,Raven Software,9.99,0.9605402542372882,11328,Action,1,17.22,0,9,game,0,0,5-10
+40700,Machinarium,Amanita Design,19.99,0.9535765799455099,18719,Adventure|Indie,2,17.14,0,12,game,0,0,10-20
+8850,BioShock 2,"2K Marin, 2K China, Digital Extremes, 2K Australia",19.99,0.8813647384828541,11548,Action,1,16.82,17,6,game,0,1,10-20
+34030,Total War: NAPOLEON – Definitive Edition,"CREATIVE ASSEMBLY, Feral Interactive (Mac)",19.99,0.9142950605168466,18342,Strategy,1,16.78,0,12,game,0,0,10-20
+21090,F.E.A.R.,"Monolith Productions, Inc., Timegate",1.99,0.9353011121214241,14297,Action,1,16.55,17,2,game,0,1,0-5
+32470,STAR WARS Empire at War - Gold Pack,Petroglyph,19.99,0.9779058597502401,36435,Strategy,1,16.54,0,6,game,0,0,10-20
+39000,Moonbase Alpha,"Virtual Heroes, Army Game Studio",0.0,0.9051503146119786,12873,Adventure|Simulation|Strategy,3,16.42,0,7,game,0,0,free
+40800,Super Meat Boy,Team Meat,14.99,0.9387293469708891,30504,Indie,1,16.02,0,10,game,0,0,10-20
+8500,EVE Online,CCP,0.0,0.7338568935427574,40110,Action|Massively Multiplayer|RPG|Strategy|Free To Play,5,15.98,0,13,game,0,0,free
+47780,Dead Space 2,Visceral Games,19.99,0.940481104814801,26647,Action|Adventure,2,15.87,0,5,game,0,0,10-20
+47890,The Sims 3,"The Sims Studio, Maxis",19.99,0.8576830636116007,31205,Simulation,1,15.86,0,2,game,0,0,10-20
+50130,Mafia II (Classic),2K Czech,29.99,0.9284509035488787,36744,Action,1,15.71,18,4,game,0,1,20-40
+105600,Terraria,Re-Logic,9.99,0.9753960989673361,1254232,Action|Adventure|Indie|RPG,4,15.56,0,15,game,0,0,5-10
+99900,Spiral Knights,Grey Havens,0.0,0.8386300016466326,24292,Action|Adventure|Casual|Indie|Massively Multiplayer|RPG|Free To Play,7,15.48,0,9,game,0,0,free
+19680,Alice: Madness Returns,Spicy Horse Games,9.99,0.9060865927630203,28686,Action|Adventure,2,15.47,17,3,game,0,1,5-10
+113200,The Binding of Isaac,"Edmund McMillen, Florian Himsl",4.99,0.9445320715036803,49452,Action|Adventure|Indie|RPG,4,15.19,0,4,game,0,0,0-5
+24240,PAYDAY The Heist,OVERKILL - a Starbreeze Studio.,3.29,0.9296960320349472,21976,Action,1,15.13,17,12,game,0,1,0-5
+24200,DC Universe Online,Dimensional Ink Games,0.0,0.8063034669067988,22210,Action|Adventure|Massively Multiplayer|RPG|Free To Play,5,15.1,0,9,game,0,0,free
+42680,Call of Duty: Modern Warfare 3 (2011),"Infinity Ward, Sledgehammer Games",39.99,0.9031483120495638,15818,Action,1,15.08,18,6,game,0,1,20-40
+110800,L.A. Noire,"Team Bondi, Rockstar Leeds",5.99,0.8590910532491833,31531,Adventure|Strategy,2,15.08,17,3,game,0,1,5-10
+55230,Saints Row: The Third,Volition,9.99,0.9552914313673524,49051,Action,1,15.06,17,10,game,0,1,5-10
+113400,APB Reloaded,Little Orbit,0.0,0.6334095623038877,37606,Action|Massively Multiplayer|Free To Play,3,15.0,17,3,game,0,1,free
+200210,Realm of the Mad God Exalt,"Wild Shadow Studios, Deca Live Operations GmbH",0.0,0.8284683707935449,47962,Action|Adventure|Indie|Massively Multiplayer|RPG|Free To Play,6,14.8,0,7,game,0,0,free
+204100,Max Payne 3,Rockstar Studios,5.99,0.8699105902468565,56146,Action,1,14.52,17,4,game,0,1,5-10
+212500,The Lord of the Rings Online,Standing Stone Games,0.0,0.8150252257599525,23587,Action|Adventure|Massively Multiplayer|RPG|Free To Play,5,14.5,0,6,game,0,0,free
+201790,Orcs Must Die! 2,Robot Entertainment,14.99,0.9200555598425805,12959,Action|Adventure|Indie|RPG|Strategy,5,14.35,0,12,game,0,0,10-20
+204300,Awesomenauts,Ronimo Games,5.99,0.8494541761868495,11817,Action|Indie|Strategy,3,14.35,0,19,game,0,0,5-10
+208580,STAR WARS Knights of the Old Republic II - The Sith Lords,"Obsidian Entertainment, Aspyr (Mac, Linux, & Windows Update)",9.99,0.9364635984747717,22554,RPG,1,14.29,0,7,game,0,0,5-10
+49520,Borderlands 2,"Gearbox Software, Aspyr (Mac), Aspyr (Linux)",19.99,0.8988286518848057,211295,Action|RPG,2,14.22,17,11,game,0,1,10-20
+200710,Torchlight II,Runic Games,19.99,0.9230127020096607,33538,Action|Adventure|Indie|RPG,4,14.21,0,9,game,0,0,10-20
+200510,XCOM: Enemy Unknown,"Firaxis Games, Feral Interactive (Linux)",14.99,0.9309358901678539,40571,Strategy,1,14.16,17,9,game,0,1,10-20
+218230,PlanetSide 2,Rogue Planet Games,0.0,0.8032568428346792,75042,Action|Massively Multiplayer|Free To Play,3,14.05,0,6,game,0,0,free
+221640,Super Hexagon,Terry Cavanagh,2.99,0.9723876556578235,18470,Action|Indie,2,14.03,0,3,game,0,0,0-5
+220240,Far Cry 3,"Ubisoft Montreal, Massive Entertainment, and Ubisoft Shanghai",19.99,0.8732315785278763,125465,Action|Adventure,2,14.01,17,5,game,0,1,10-20
+228280,Baldur's Gate: Enhanced Edition,Beamdog,19.99,0.925626204238921,15570,Adventure|RPG,2,13.89,0,8,game,0,0,10-20
+212480,Sonic & All-Stars Racing Transformed Collection,Sumo Digital,19.99,0.9347408829174664,11983,Racing|Sports,2,13.85,0,13,game,0,0,10-20
+219890,Antichamber,Alexander Bruce,19.99,0.9534476468442175,13705,Adventure|Indie,2,13.85,0,3,game,0,0,10-20
+211500,RaceRoom Racing Experience,KW Studios,0.0,0.7620803749913835,29014,Racing|Simulation|Sports|Free To Play,4,13.82,0,13,game,0,0,free
+212070,Star Conflict,Star Gem Inc.,0.0,0.7308068619137695,15331,Action|Adventure|Massively Multiplayer|RPG|Simulation|Free To Play,6,13.77,0,9,game,0,0,free
+203160,Tomb Raider Game of the Year,"Crystal Dynamics, Eidos-Montréal, Feral Interactive (Mac), Nixxes",19.99,0.9594324506423432,176619,Action|Adventure,2,13.76,17,10,game,0,1,10-20
+34870,Sniper: Ghost Warrior 2,City Interactive,9.99,0.7570841444949167,13869,Action,1,13.74,17,6,game,0,1,5-10
+230410,Warframe,Digital Extremes,0.0,0.8783449979415398,684978,Action|RPG|Free To Play,3,13.7,17,25,game,0,1,free
+8870,BioShock Infinite,"Irrational Games, Virtual Programming (Linux)",29.99,0.9343354574006499,110166,Action,1,13.7,17,8,game,0,1,20-40
+221380,Age of Empires II (Retired),"Skybox Labs, Hidden Path Entertainment, Ensemble Studios, Forgotten Empires",19.99,0.9582240825876848,85049,Strategy,1,13.66,0,11,game,0,0,10-20
+104900,ORION: Prelude,DANKIE,9.99,0.7762695875478225,19081,Action|Adventure|Indie|RPG,4,13.64,0,16,game,0,0,5-10
+233720,Surgeon Simulator,Bossa Studios,9.99,0.8256156220834231,13929,Action|Indie|Simulation,3,13.63,0,5,game,0,0,5-10
+223710,Cry of Fear,Team Psykskallar,0.0,0.88654536507901,89419,Action|Adventure|Indie,3,13.62,0,6,game,0,0,free
+224760,FEZ,Polytron Corporation,9.99,0.931268561731014,11785,Indie,1,13.6,0,6,game,0,0,5-10
+236090,Dust: An Elysian Tail,Humble Hearts LLC,14.99,0.9507898783727108,14306,Action|Adventure|Indie|RPG,4,13.54,0,7,game,0,0,10-20
+241600,Rogue Legacy,Cellar Door Games,14.99,0.9211896843822551,15937,Action|Adventure|Indie|RPG,4,13.45,0,8,game,0,0,10-20
+231430,Company of Heroes 2,"Relic Entertainment, Feral Interactive (Mac), Feral Interactive (Linux)",19.99,0.8083998210962184,69311,Strategy,1,13.45,17,12,game,0,1,10-20
+223750,DCS World Steam Edition,Eagle Dynamics SA,0.0,0.8504865538564786,41722,Simulation|Free To Play,2,13.35,0,25,game,0,0,free
+218620,PAYDAY 2,"OVERKILL - a Starbreeze Studio., Sidetrack Games",4.99,0.8991208363789993,447357,Action|RPG,2,13.32,18,21,game,0,1,0-5
+236850,Europa Universalis IV,"Paradox Development Studio, Paradox Tinto",49.99,0.8638093590519851,92488,Simulation|Strategy,2,13.32,0,12,game,0,0,40+
+236390,War Thunder,Gaijin Entertainment,0.0,0.7128672101154458,811116,Action|Massively Multiplayer|Simulation|Free To Play,4,13.31,0,25,game,0,0,free
+206420,Saints Row IV: Re-Elected,Deep Silver Volition,19.99,0.8759307795115686,57613,Action|Adventure,2,13.3,17,12,game,0,1,10-20
+235600,Tom Clancy’s Splinter Cell Blacklist,Ubisoft Toronto,19.99,0.7801023017902813,19550,Action|Adventure,2,13.3,0,4,game,0,0,10-20
+245170,Skullgirls 2nd Encore,Hidden Variable Studios,24.99,0.8885492897115799,23230,Action|Indie,2,13.29,0,20,game,0,0,20-40
+239820,Game Dev Tycoon,Greenheart Games,9.99,0.9508755464447134,40489,Casual|Indie|Simulation|Strategy,4,13.27,0,7,game,0,0,5-10
+225080,Brothers - A Tale of Two Sons,Starbreeze Studios AB,14.99,0.9443127962085308,33760,Action|Adventure|Indie,3,13.26,0,3,game,0,0,10-20
+221910,The Stanley Parable,Galactic Cafe,14.99,0.924147495109086,40381,Adventure|Indie,2,13.14,0,9,game,0,0,10-20
+40970,Stronghold Crusader HD (2012),Firefly Studios,1.99,0.9756924816280385,17690,Simulation|Strategy,2,13.13,0,8,game,0,0,0-5
+238960,Path of Exile,Grinding Gear Games,0.0,0.8905148039900883,251824,Action|Adventure|Indie|Massively Multiplayer|RPG|Free To Play,6,13.12,0,16,game,0,0,free
+209000,Batman: Arkham Origins,"WB Games Montreal, Splash Damage",3.99,0.9013438428737564,46434,Action|Adventure,2,13.12,13,7,game,0,1,0-5
+238010,Deus Ex: Human Revolution - Director's Cut,Eidos Montreal,19.99,0.9188305368474325,25687,Action|RPG,2,13.12,17,11,game,0,1,10-20
+224260,No More Room in Hell,No More Room in Hell Team,0.0,0.8986714411749442,77076,Action|Indie|Free To Play,3,13.1,0,13,game,0,0,free
+108600,Project Zomboid,The Indie Stone,24.99,0.9430073805088542,381681,Indie|RPG|Simulation|Early Access,4,13.08,0,14,game,1,0,20-40
+237990,The Banner Saga,Stoic,24.99,0.8877460411425189,13514,Indie|RPG|Strategy,3,12.9,0,10,game,0,0,20-40
+269210,Hero Siege,Panic Art Studios Ltd,7.99,0.6728077037196882,37073,Action|Adventure|Indie|Massively Multiplayer|RPG,5,12.85,0,14,game,0,0,5-10
+250600,The Plan,Krillbite Studio,0.0,0.9228144091004845,23735,Casual|Indie|Free To Play,3,12.81,0,4,game,0,0,free
+242920,Banished,Shining Rock Software LLC,19.99,0.9014336446139681,38015,Indie|Simulation|Strategy,3,12.8,0,5,game,0,0,10-20
+239160,Thief,"Eidos-Montréal, Feral Interactive (Mac)",19.99,0.7535859191953826,17499,Action|Adventure,2,12.77,17,14,game,0,1,10-20
+264200,One Finger Death Punch,Silver Dollar Games,4.99,0.9800063724709256,12554,Action|Casual|Indie,3,12.76,0,5,game,0,0,0-5
+256290,Child of Light,Ubisoft Montréal,4.49,0.9097639220202353,12157,RPG,1,12.61,0,8,game,0,0,0-5
+265630,Fistful of Frags,Fistful of Frags Team,0.0,0.9138886635845027,36987,Action|Indie|Free To Play,3,12.58,0,16,game,0,0,free
+266840,Age of Mythology: Extended Edition,"SkyBox Labs, Ensemble Studios, Forgotten Empires",29.99,0.9342750882895271,31997,Simulation|Strategy,2,12.58,0,11,game,0,0,20-40
+248570,Toribash,Nabi Studios,0.0,0.8827676085539956,16881,Action|Indie|Strategy|Free To Play,4,12.56,0,11,game,0,0,free
+282800,100% Orange Juice,"Orange_Juice, Fruitbat Factory",6.99,0.9324106423004569,14884,Indie|Strategy,2,12.56,0,20,game,0,0,5-10
+262410,World of Guns: Gun Disassembly,Noble Empire Corp.,0.0,0.8384176835367073,19996,Casual|Indie|Simulation|Free To Play,4,12.55,0,6,game,0,0,free
+278360,A Story About My Uncle,Gone North Games,14.99,0.9264331993766916,12193,Adventure|Casual|Indie,3,12.53,0,6,game,0,0,10-20
+233290,Murdered: Soul Suspect,Airtight Games,19.99,0.8725328947368421,12160,Action|Adventure|RPG,3,12.51,17,9,game,0,1,10-20
+287450,Rise of Nations: Extended Edition,"SkyBox Labs, Big Huge Games",19.99,0.9461668753221887,13579,Simulation|Strategy,2,12.49,0,9,game,0,0,10-20
+250760,Shovel Knight: Treasure Trove,Yacht Club Games,39.99,0.9532004197271773,14295,Action|Adventure|Indie,3,12.45,0,18,game,0,0,20-40
+313340,Mountain,David OReilly,0.79,0.8887342457279827,12933,Casual|Indie|RPG|Simulation,4,12.3,0,7,game,0,0,0-5
+250400,How to Survive,Eko Software,14.99,0.8257640674093116,14004,Action|Adventure|RPG,3,12.27,0,12,game,0,0,10-20
+265550,Dead Rising 3 Apocalypse Edition,Capcom Game Studio Vancouver,5.99,0.7759730967372639,13976,Action,1,12.25,17,11,game,0,1,5-10
+288470,Fable Anniversary,Lionhead Studios,34.99,0.8613782051282052,14976,RPG,1,12.24,0,10,game,0,0,20-40
+214490,Alien: Isolation,"Creative Assembly, Feral Interactive (Mac), Feral Interactive (Linux)",39.99,0.9287164082162864,49268,Action,1,12.17,16,11,game,0,1,20-40
+307690,Sleeping Dogs: Definitive Edition,"United Front Games, Feral Interactive (Mac)",19.99,0.9413324080499653,72050,Action|Adventure|Racing,3,12.16,17,8,game,0,1,10-20
+261640,Borderlands: The Pre-Sequel,"2K Australia, Gearbox Software, Aspyr (Linux)",39.99,0.7909662879143582,31947,Action|RPG,2,12.15,17,9,game,0,1,20-40
+317360,Double Action: Boogaloo,"Double Action Factory, Jorge Rodriguez",0.0,0.9302733006306938,11416,Action|Indie|Free To Play,3,12.12,0,6,game,0,0,free
+250900,The Binding of Isaac: Rebirth,"Nicalis, Inc., Edmund McMillen",14.99,0.9652966831490638,431976,Action,1,12.09,0,10,game,0,0,10-20
+274940,Depth,Ammobox Studios,19.99,0.8966611654183064,23631,Action|Indie,2,12.09,17,16,game,0,1,10-20
+331470,Everlasting Summer,Soviet Games,0.0,0.943794418996338,78373,Adventure|Casual|Indie|Free To Play,4,12.05,0,5,game,0,0,free
+298110,Far Cry 4,"Ubisoft Montreal, Red Storm, Shanghai, Toronto, Kiev",29.99,0.847246463184482,70473,Action|Adventure,2,12.05,17,5,game,0,1,20-40
+332570,Amazing Frog?,Fayju,19.99,0.9444788259216692,11311,Action|Adventure|Indie|Early Access,4,12.04,0,12,game,1,0,10-20
+248390,Craft The World,"Dekovir Entertainment, Sibear Games",18.99,0.8869353351771369,15186,Indie|RPG|Simulation|Strategy,4,12.04,0,10,game,0,0,10-20
+334230,Town of Salem,BlankMediaGames,4.99,0.883227520082923,30872,Action|Casual|RPG|Strategy,4,11.98,0,6,game,0,0,0-5
+335670,LISA: The Painful,Dingaling Productions,19.99,0.9556110102843315,13224,Adventure|Indie|RPG,3,11.98,0,6,game,0,0,10-20
+314160,Microsoft Flight Simulator X: Steam Edition,Microsoft Game Studios,24.99,0.8631345637440859,23461,Simulation,1,11.97,0,4,game,0,0,20-40
+322170,Geometry Dash,RobTop Games,4.99,0.9306709321786811,620793,Action|Indie,2,11.96,0,8,game,0,0,0-5
+343780,Cat Goes Fishing,Cat5Games,6.99,0.9433623782675551,15608,Casual|Indie|Simulation,3,11.88,0,5,game,0,0,5-10
+297000,Heroes of Might & Magic III - HD Edition,Dotemu,12.49,0.7955684386361404,20354,RPG|Strategy,2,11.86,0,6,game,0,0,10-20
+335240,Transformice,Atelier 801,0.0,0.8810415306928653,29111,Free To Play|Indie|Massively Multiplayer,3,11.85,0,6,game,0,0,free
+298630,The Escapists,Mouldy Toof Studios,17.99,0.9031380753138075,14340,Action|Adventure|Indie|Simulation|Strategy,5,11.81,0,7,game,0,0,10-20
+244160,Homeworld Remastered Collection,"Gearbox Software, Aspyr (Mac)",34.99,0.8792286592968166,12031,Simulation|Strategy,2,11.78,0,10,game,0,0,20-40
+323470,DRAGON BALL XENOVERSE,DIMPS,39.99,0.8991701010557218,17713,Action,1,11.78,0,12,game,0,0,20-40
+255710,Cities: Skylines,Colossal Order,29.99,0.927303944441676,220741,Simulation|Strategy,2,11.75,0,8,game,0,0,20-40
+311560,Assassin’s Creed Rogue,"Ubisoft Sofia, Ubisoft Kiev",19.99,0.8647818914956011,21824,Action|Adventure,2,11.75,17,9,game,0,1,10-20
+293760,Automation - The Car Company Tycoon Game,Camshaft Software Ltd,29.99,0.9393357761879835,17193,Indie|Racing|Simulation|Strategy|Early Access,5,11.74,0,7,game,1,0,20-40
+346900,AdVenture Capitalist,Hyper Hippo Games,0.0,0.8748679693688935,60592,Casual|Indie|Free To Play,3,11.69,0,5,game,0,0,free
+270150,RUNNING WITH RIFLES,Osumia Games,14.99,0.8800570187347271,14732,Action|Indie,2,11.68,0,15,game,0,0,10-20
+365670,Blender,Blender Foundation,0.0,0.9593453846235116,94651,Animation & Modeling|Design & Illustration|Video Production,3,11.62,0,0,game,0,0,free
+247080,Crypt of the NecroDancer,Brace Yourself Games,1.49,0.9534177215189873,23700,Action|Indie|RPG,3,11.62,0,31,game,0,0,0-5
+220200,Kerbal Space Program,Squad,39.99,0.9582098302986873,122804,Indie|Simulation,2,11.61,0,6,game,0,0,20-40
+362490,Exanima,Bare Mettle Entertainment,14.99,0.8037753437427173,12873,Action|Adventure|Indie|RPG|Simulation|Early Access,6,11.61,0,2,game,1,0,10-20
+363970,Clicker Heroes,Playsaurus,0.0,0.8956586008547832,62238,Adventure|Casual|Indie|RPG|Simulation|Strategy|Free To Play,7,11.57,0,17,game,0,0,free
+284160,BeamNG.drive,BeamNG,24.99,0.9724230247738347,404903,Racing|Simulation|Early Access,3,11.53,0,24,game,1,0,20-40
+341940,Hatred,Destructive Creations,1.79,0.8464880794952204,26467,Action|Indie,2,11.52,18,7,game,0,1,0-5
+333930,Dirty Bomb,Splash Damage,0.0,0.8132872923310019,56761,Action|Free To Play,2,11.52,0,13,game,0,0,free
+312530,Duck Game,Landon Podbielski,12.99,0.9717174909148365,25316,Action|Indie,2,11.51,0,18,game,0,0,10-20
+286160,Tabletop Simulator,Berserk Games,19.99,0.9579242341241414,47462,Casual|Indie|RPG|Simulation|Strategy,5,11.51,0,20,game,0,0,10-20
+351640,Eternal Senia,Sanctum Games,0.0,0.974554496477414,12065,Action|Free To Play|Indie|RPG,4,11.47,0,2,game,0,0,free
+371970,Barony,Turning Wheel LLC,19.99,0.9124361670171223,13316,Action|Adventure|Indie|RPG,4,11.46,0,15,game,0,0,10-20
+304050,Trove,gamigo US Inc.,0.0,0.7975527526147417,92839,Action|Adventure|Casual|Massively Multiplayer|RPG|Free To Play,6,11.41,0,19,game,0,0,free
+356670,Spooky's Jump Scare Mansion,Lag Studios,0.0,0.9258525993102568,15658,Action|Adventure|Free To Play|Indie,4,11.36,0,2,game,0,0,free
+365450,Hacknet,Team Fractal Alligator,9.99,0.939502616261979,17009,Indie|Simulation,2,11.32,0,11,game,0,0,5-10
+230290,Universe Sandbox,Giant Army,29.99,0.963995640097043,28441,Casual|Indie|Simulation|Early Access,4,11.29,0,16,game,1,0,20-40
+386360,SMITE,Titan Forge Games,0.0,0.7866806799793137,119886,Action|Adventure|Casual|Indie|Massively Multiplayer|RPG|Simulation|Strategy|Free To Play,9,11.25,0,11,game,0,0,free
+391540,Undertale,tobyfox,1.99,0.9660652498644196,315311,Indie|RPG,2,11.23,0,5,game,0,0,0-5
+24010,Train Simulator Classic,Dovetail Games,29.99,0.7337368394283098,19661,Simulation,1,11.22,0,9,game,0,0,20-40
+303210,The Beginner's Guide,Everything Unlimited Ltd.,9.99,0.8851560163493171,20062,Adventure|Indie,2,11.18,0,5,game,0,0,5-10
+233450,Prison Architect,"Introversion Software, Double Eleven",29.99,0.8895594045376498,59987,Indie|Simulation|Strategy,3,11.17,0,7,game,0,0,20-40
+341800,Keep Talking and Nobody Explodes,Steel Crate Games,14.99,0.973516361619523,14424,Indie,1,11.16,0,15,game,0,0,10-20
+406150,Refunct,Dominique Grieshofer,2.99,0.9603120124804992,16025,Adventure|Casual|Indie,3,11.14,0,9,game,0,0,0-5
+368230,Kingdom: Classic,"Noio, Licorice",0.0,0.9060872609513807,22851,Indie|Simulation|Strategy,3,11.13,0,9,game,0,0,free
+246900,Viscera Cleanup Detail,RuneStorm,12.99,0.9262670269674075,18133,Indie|Simulation,2,11.12,0,15,game,0,0,10-20
+38400,Fallout: A Post Nuclear Role Playing Game,Interplay Inc.,9.99,0.9514454277286136,16950,RPG,1,11.1,16,3,game,0,1,5-10
+311210,Call of Duty: Black Ops III,"Treyarch, Aspyr (Mac)",59.99,0.8857896909279666,159898,Action|Adventure,2,11.09,17,15,game,0,1,40+
+388410,Darksiders II Deathinitive Edition,"Gunfire Games, Vigil Games, THQ Nordic",29.99,0.7893817042304447,16594,Action|Adventure|RPG,3,11.09,0,10,game,0,0,20-40
+368500,Assassin's Creed Syndicate,"Ubisoft Quebec, in collaboration with Ubisoft Annecy, Bucharest, Kiev, Montreal, Montpellier, Shanghai, Singapore, Sofia, Toronto studios",29.99,0.8009171410499684,31620,Action|Adventure,2,11.05,17,10,game,0,1,20-40
+417860,Emily is Away,Kyle Seeley,0.0,0.8857036945508464,32372,Adventure|Casual|Free To Play|Indie|Simulation,5,11.05,0,4,game,0,0,free
+376210,The Isle,Afterthought LLC,19.99,0.8056550212688853,115897,Action|Adventure|Indie|Massively Multiplayer|Simulation|Early Access,6,11.02,0,6,game,1,0,10-20
+242680,Nuclear Throne,Vlambeer,5.99,0.9645702996378005,15185,Action|Indie|RPG,3,11.01,0,22,game,0,0,5-10
+429050,Feed and Grow: Fish,Old B1ood,14.99,0.7865451265251864,21063,Action|Indie|Simulation|Early Access,4,10.91,0,5,game,1,0,10-20
+323850,Move or Die,"Xelu, Those Awesome Guys",14.99,0.8979777737292768,16467,Action|Indie,2,10.88,0,23,game,0,0,10-20
+225840,Sven Co-op,Sven Co-op team,0.0,0.9354236198291436,32659,Action|Casual|Indie|Free To Play,4,10.87,0,10,game,0,0,free
+400910,Rabi-Ribi,"CreSpirit, GemaYue",17.99,0.9514320140884234,10789,Action|Adventure|Casual|Indie,4,10.86,0,10,game,0,0,10-20
+210970,The Witness,"Thekla, Inc.",39.99,0.8517719218537029,17608,Adventure|Indie,2,10.86,0,8,game,0,0,20-40
+434570,Blood and Bacon,Big Corporation,0.99,0.9563254593175853,28575,Action|Adventure|Casual,3,10.85,0,14,game,0,0,0-5
+268500,XCOM 2,"Firaxis Games, Feral Interactive (Mac), Feral Interactive (Linux)",19.99,0.8498141724479683,80720,Strategy,1,10.84,0,7,game,0,0,10-20
+383870,Firewatch,Campo Santo,19.99,0.9048484592298263,94628,Adventure|Indie,2,10.83,0,9,game,0,0,10-20
+391220,Rise of the Tomb Raider,"Crystal Dynamics, Eidos-Montréal, Feral Interactive (Mac), Feral Interactive (Linux), Nixxes",29.99,0.9423781964075723,130107,Action|Adventure,2,10.83,17,14,game,0,1,20-40
+246620,Plague Inc: Evolved,Ndemic Creations,14.99,0.942270654660982,60749,Casual|Indie|Simulation|Strategy,4,10.8,0,23,game,0,0,10-20
+431730,Aseprite,Igara Studio,19.99,0.9885743128527509,21793,Animation & Modeling|Design & Illustration|Game Development,3,10.79,0,1,game,0,0,10-20
+322500,SUPERHOT,SUPERHOT Team,24.99,0.9203862660944206,27960,Action|Indie,2,10.78,0,11,game,0,0,20-40
+438040,Shakes and Fidget,Playa Games GmbH,0.0,0.9202303076174515,36994,Adventure|Casual|Indie|Massively Multiplayer|RPG|Strategy|Free To Play,7,10.78,0,10,game,0,0,free
+413150,Stardew Valley,ConcernedApe,14.99,0.9853201448418238,909682,Indie|RPG|Simulation,3,10.78,0,15,game,0,0,10-20
+386940,Ultimate Chicken Horse,Clever Endeavour Games,14.99,0.9595028357668638,41435,Action|Casual|Indie,3,10.76,0,20,game,0,0,10-20
+365590,Tom Clancy’s The Division,Massive Entertainment,5.99,0.7225437997138032,77569,Action|Adventure|RPG,3,10.75,17,11,game,0,1,5-10
+257850,Hyper Light Drifter,Heart Machine,19.99,0.9336844777255997,15758,Action|Adventure|Indie|RPG,4,10.69,0,14,game,0,0,10-20
+372000,Tree of Savior (English Ver.),"IMCGAMES Co.,Ltd.",0.0,0.6383497512923046,20506,Massively Multiplayer|RPG|Free To Play,3,10.69,0,7,game,0,0,free
+311690,Enter the Gungeon,Dodge Roll,14.99,0.9514476782046787,79852,Action|Adventure|Indie,3,10.67,0,11,game,0,0,10-20
+207140,SpeedRunners,DoubleDutch Games,14.99,0.9464730834827481,22867,Action|Casual|Indie|Racing|Sports,5,10.63,0,24,game,0,0,10-20
+427730,Who's Your Daddy?!,Evil Tortilla Games,9.99,0.8085795849085718,25922,Action|Casual|Indie,3,10.57,0,11,game,0,0,5-10
+283640,Salt and Sanctuary,Ska Studios,17.99,0.8913720642768851,20225,Action|Indie|RPG,3,10.56,17,9,game,0,1,10-20
+364360,Total War: WARHAMMER,"CREATIVE ASSEMBLY, Feral Interactive (Linux), Feral Interactive (Mac)",59.99,0.7907988809449797,32170,Action|Strategy,2,10.54,0,19,game,0,0,40+
+361280,Turmoil,Gamious,4.41,0.9284043757072803,13255,Indie|Simulation|Strategy,3,10.51,0,8,game,0,0,0-5
+381210,Dead by Daylight,Behaviour Interactive Inc.,7.99,0.7847570110960251,683488,Action,1,10.48,17,20,game,0,1,5-10
+447530,VA-11 Hall-A: Cyberpunk Bartender Action,Sukeban Games,14.99,0.973429242513212,34060,Adventure|Indie|Simulation,3,10.46,0,7,game,0,0,10-20
+423230,Furi,The Game Bakers,19.99,0.9036016949152542,11328,Action|Indie,2,10.42,0,12,game,0,0,10-20
+367450,Poly Bridge,Dry Cactus,9.99,0.9107443779417747,17209,Indie|Simulation,2,10.4,0,11,game,0,0,5-10
+211820,Starbound,Chucklefish,14.99,0.9031697586959753,87483,Action|Adventure|Casual|Indie|RPG,5,10.38,0,11,game,0,0,10-20
+477160,Human Fall Flat,No Brakes Games,19.99,0.9459896983075791,176670,Adventure|Casual|Indie|Simulation,4,10.38,0,22,game,0,0,10-20
+495890,Montaro,JCKSLAP,0.99,0.9500424168159111,10609,Casual|Indie,2,10.37,0,4,game,0,0,0-5
+437920,Tricky Towers,WeirdBeard,14.99,0.9071187530130163,12446,Casual|Indie,2,10.35,0,21,game,0,0,10-20
+384190,ABZU,Giant Squid,19.99,0.9307400379506642,22134,Adventure|Casual|Indie|Simulation,4,10.35,0,6,game,0,0,10-20
+448510,Overcooked,Ghost Town Games Ltd.,16.99,0.8972537532039546,13655,Action|Casual|Indie|Simulation,4,10.34,0,16,game,0,0,10-20
+337000,Deus Ex: Mankind Divided,"Eidos Montreal, Feral Interactive (Linux/Mac)",29.99,0.7724609058827339,30887,Action|RPG,2,10.29,17,16,game,0,1,20-40
+475150,Titan Quest Anniversary Edition,"Iron Lore Entertainment, THQ Nordic",19.99,0.9101524987515845,26033,Action|RPG,2,10.27,0,13,game,0,0,10-20
+434650,Lost Castle / 失落城堡,Hunter Studio,9.99,0.8693676637637259,18487,Action|Adventure|Indie|RPG,4,10.27,0,18,game,0,0,5-10
+412830,STEINS;GATE,MAGES. Inc.,29.99,0.9704744214844052,25842,Adventure,1,10.25,0,9,game,0,0,20-40
+409720,BioShock 2 Remastered,"2K Marin, 2K China, Digital Extremes, 2K Australia, Blind Squirrel, Feral Interactive (Mac)",19.99,0.7262829852679294,24708,Action|RPG,2,10.23,17,6,game,0,1,10-20
+409710,BioShock Remastered,"2K Boston, 2K Australia, Blind Squirrel, Feral Interactive (Mac)",19.99,0.8388109062893436,53217,Action|RPG,2,10.23,17,10,game,0,1,10-20
+459820,Crush Crush,Sad Panda Studios,0.0,0.8881427875582771,28742,Casual|Indie|Free To Play,3,10.14,0,6,game,0,0,free
+454650,DRAGON BALL XENOVERSE 2,"QLOC, Dimps Corporation",19.99,0.900602278182691,45826,Action|Adventure|Casual|Massively Multiplayer,4,10.11,0,15,game,0,0,10-20
+493490,City Car Driving,"Forward Development, Ltd.",24.99,0.8279771495532444,34135,Indie|Racing|Simulation,3,10.09,0,9,game,0,0,20-40
+415200,Motorsport Manager,Playsport Games,19.99,0.9147447525265613,11577,Racing|Simulation|Sports|Strategy,4,10.08,0,6,game,0,0,10-20
+475550,Beholder,Alawar Stargaze (Warm Lamp Games),13.99,0.919008545555036,23521,Adventure|Indie|Strategy,3,10.08,1,10,game,0,1,10-20
+493340,Planet Coaster,"Frontier Developments, Aspyr (Mac)",8.99,0.9100674745711504,59578,Action|Adventure|Casual|Simulation|Strategy,5,10.05,0,6,game,0,0,5-10
+553640,ICEY,FantaBlade Network,10.99,0.9008402089168117,26422,Action|Adventure|RPG,3,10.05,0,7,game,0,0,10-20
+462780,Darksiders Warmastered Edition,"KAIKO, Vigil Games",19.99,0.8821260781151392,14261,Action|Adventure|RPG,3,10.02,0,9,game,0,0,10-20
+460920,Steep,"Ubisoft Annecy, Ubisoft Montpellier, Ubisoft Kiev",4.49,0.8287730593041971,32308,Action|Sports,2,10.01,0,7,game,0,0,0-5
+420530,OneShot,Future Cat LLC,9.99,0.982170350136578,60405,Adventure|Casual|Indie,3,10.0,0,6,game,0,0,5-10
+541570,Sally Face - Episode One,Portable Moose,2.99,0.9734942280193911,28673,Adventure|Indie,2,9.98,0,6,game,0,0,0-5
+470220,UNO,Ubisoft Entertainment,3.99,0.6987549706494982,42248,Casual,1,9.92,0,15,game,0,0,0-5
+438100,VRChat,VRChat Inc.,0.0,0.7335172552889567,277654,Adventure|Casual|Massively Multiplayer|Simulation|Sports|Free To Play|Early Access,7,9.85,0,16,game,1,0,free
+509980,BIGFOOT,CyberLight Game Studio,19.99,0.8138785761083206,18316,Action|Adventure|Indie|Early Access,4,9.85,0,10,game,1,0,10-20
+428690,Youtubers Life,UPLAY Online,19.99,0.7773170376836898,13746,Adventure|Casual|Indie|Simulation|Strategy,5,9.84,0,10,game,0,0,10-20
+304390,FOR HONOR,"Ubisoft Montreal, Ubisoft Quebec, Ubisoft Toronto, Blue Byte",29.99,0.6899165759883932,110280,Action,1,9.81,17,14,game,0,1,20-40
+518790,theHunter: Call of the Wild,Expansive Worlds,0.0,0.891024213614228,206578,Adventure|Simulation|Sports,3,9.8,0,9,game,0,0,free
+481510,Night in the Woods,Infinite Fall,19.99,0.9466156660568767,18039,Adventure,1,9.79,0,8,game,0,0,10-20
+578310,BRAIN / OUT,Desertkun,0.0,0.8208552631578947,15200,Action|Free To Play|Indie|Massively Multiplayer,4,9.78,0,10,game,0,0,free
+503560,911 Operator,Jutsu Games,2.99,0.890067235045401,14427,Casual|Indie|Simulation|Strategy,4,9.78,0,8,game,0,0,0-5
+460930,Tom Clancy's Ghost Recon Wildlands,"Ubisoft Paris, Ubisoft Annecy, Ubisoft Bucharest, Ubisoft Montpellier, Ubisoft Milan, Reflections, Ubisoft Belgrade",49.99,0.7896386086580682,101801,Action|Adventure,2,9.75,17,7,game,0,1,40+
+524220,NieR:Automata,"Square Enix, PlatinumGames Inc.",39.99,0.8835773218769751,117082,Action|RPG,2,9.72,0,13,game,0,0,20-40
+365360,Battle Brothers,Overhype Studios,29.99,0.8794105515767371,26669,RPG|Simulation|Strategy,3,9.71,0,6,game,0,0,20-40
+269950,X-Plane 11,Laminar Research,29.99,0.9302469454039285,19397,Simulation,1,9.69,0,9,game,0,0,20-40
+383980,Rivals of Aether,Aether Studios,14.99,0.9646466151965899,33547,Indie,1,9.69,0,21,game,0,0,10-20
+312520,Rain World,Videocult,11.24,0.9406571646624451,48481,Action|Adventure|Indie,3,9.69,0,16,game,0,0,10-20
+563560,Alien Swarm: Reactive Drop,Reactive Drop Team,0.0,0.9492814171122995,23936,Action|Free To Play,2,9.63,0,29,game,0,0,free
+410900,Forts,EarthWork Games,14.99,0.9281693417073739,21495,Action|Indie|Strategy,3,9.63,0,16,game,0,0,10-20
+368070,Sniper Ghost Warrior 3,CI Games,19.99,0.6742651861528413,15310,Action,1,9.62,17,8,game,0,1,10-20
+501300,What Remains of Edith Finch,Giant Sparrow,19.99,0.9544516908715854,47993,Adventure|Indie,2,9.62,0,7,game,0,0,10-20
+589870,Learn to Fly 3,Light Bringer Games inc.,0.0,0.947078857741682,11451,Action|Adventure|Casual|Indie|Simulation|Strategy|Free To Play,7,9.57,0,7,game,0,0,free
+636480,Ravenfield,SteelRaven7,17.99,0.9679316150757674,77210,Action|Indie|Early Access,3,9.56,0,5,game,1,0,10-20
+582660,Black Desert,Pearl Abyss,9.99,0.7532261360242687,63621,Action|Adventure|Massively Multiplayer|RPG|Strategy,5,9.54,0,9,game,0,0,5-10
+306130,The Elder Scrolls Online,ZeniMax Online Studios,19.99,0.822167582539659,135026,Action|Adventure|Massively Multiplayer|RPG,4,9.54,17,18,game,0,1,10-20
+418460,Rising Storm 2: Vietnam,"Antimatter Games, Tripwire Interactive",24.99,0.8796307171885644,42569,Action|Massively Multiplayer|Simulation|Strategy,4,9.52,0,10,game,0,0,20-40
+589590,Kindergarten,"Con Man Games, Sean Young",4.99,0.969171852561034,10445,Adventure|Indie,2,9.48,0,5,game,0,0,0-5
+304930,Unturned,Smartly Dressed Games,0.0,0.9100685160280143,565853,Action|Adventure|Casual|Indie|Free To Play,5,9.42,0,23,game,0,0,free
+657200,Hand Simulator,HFM Games,2.99,0.8419047619047619,28350,Simulation,1,9.39,0,9,game,0,0,0-5
+569480,Kingdoms and Castles,"Lion Shield, LLC",19.99,0.9355692850838482,30591,Indie|Simulation|Strategy,3,9.38,0,9,game,0,0,10-20
+386180,Crossout,Targem Games,0.0,0.748770416719514,70959,Action|Adventure|Massively Multiplayer|Racing|Free To Play,5,9.37,0,21,game,0,0,free
+397900,Business Tour - Board Game with Online Multiplayer,8Floor,0.0,0.5940324714669041,80871,Adventure|Casual|Indie|Massively Multiplayer|Simulation|Strategy|Free To Play,7,9.36,0,21,game,0,0,free
+305620,The Long Dark,Hinterland Studio Inc.,4.99,0.8899957269522487,112332,Adventure|Indie|Simulation|Strategy,4,9.35,0,19,game,0,0,0-5
+667970,VTOL VR,"Boundless Dynamics, LLC",29.99,0.9814529362040674,20111,Action|Indie|Simulation,3,9.34,0,11,game,0,0,20-40
+274520,Darkwood,Acid Wizard Studio,19.99,0.9491443615620886,22790,Action|Adventure|RPG|Strategy,4,9.31,0,11,game,0,0,10-20
+641990,The Escapists 2,"Team17, Mouldy Toof Studios",19.99,0.9075914963327004,26859,Indie|Simulation|Strategy,3,9.3,0,19,game,0,0,10-20
+648100,Raging Loop,KEMCO,29.99,0.9571402845308842,11106,Adventure|Indie,2,9.29,0,3,game,0,0,20-40
+346110,ARK: Survival Evolved,"Studio Wildcard, Instinct Games, Efecto Studios, Virtual Basement LLC",14.99,0.8391460303649447,590747,Action|Adventure|Indie|Massively Multiplayer|RPG,5,9.28,0,12,game,0,0,10-20
+380600,Fishing Planet,Fishing Planet LLC,0.0,0.8688951237161827,78769,Massively Multiplayer|Simulation|Sports|Free To Play,4,9.28,0,17,game,0,0,free
+554620,Life is Strange: Before the Storm,"Deck Nine, Feral Interactive (Mac), Feral Interactive (Linux)",16.99,0.9319780612853226,33548,Action|Adventure,2,9.27,17,10,game,0,1,10-20
+584400,Sonic Mania,"Christian Whitehead, Headcannon, PagodaWest Games",19.99,0.9436528497409327,24704,Action|Adventure|Casual,3,9.27,0,17,game,0,0,10-20
+621830,WRC 7 FIA World Rally Championship,KT Racing,19.99,0.821484375,12800,Racing,1,9.23,0,13,game,0,0,10-20
+668630,Tricolour Lovestory,HL-Galgame,1.99,0.8119726644523346,26193,Adventure|Casual|Indie,3,9.21,0,5,game,0,0,0-5
+629520,Soundpad,Leppsoft,4.99,0.9605175812167448,97917,Audio Production|Utilities,2,9.19,0,1,game,0,0,0-5
+674940,Stick Fight: The Game,Landfall West,4.99,0.9359147261266121,100101,Action|Casual|Indie,3,9.19,0,10,game,0,0,0-5
+268910,Cuphead,Studio MDHR Entertainment Inc.,19.99,0.9626048157170457,202379,Action|Indie,2,9.19,0,14,game,0,0,10-20
+698780,Doki Doki Literature Club!,Team Salvato,0.0,0.9650355338642007,233580,Casual|Free To Play|Indie,3,9.17,0,4,game,0,0,free
+253230,A Hat in Time,Gears for Breakfast,29.99,0.9793895787397006,43085,Adventure|Indie,2,9.17,0,19,game,0,0,20-40
+493900,Dungeons 3,Realmforge Studios,29.99,0.9383232116097484,12679,Simulation|Strategy,2,9.15,0,11,game,0,0,20-40
+451340,Gold Mining Simulator,Code Horizon,19.99,0.7216143615278778,15263,Indie|Simulation,2,9.15,0,16,game,0,0,10-20
+291550,Brawlhalla,Blue Mammoth Games,0.0,0.7940131026212424,417779,Action|Indie|Free To Play,3,9.14,0,21,game,0,0,free
+488790,South Park: The Fractured But Whole,Ubisoft San Francisco,29.99,0.853510344199046,32917,RPG,1,9.14,17,6,game,0,1,20-40
+355180,Codename CURE,Raptor Byte,0.0,0.847999516499456,16546,Action|Free To Play,2,9.1,0,11,game,0,0,free
+476600,Call of Duty: WWII,"Sledgehammer Games, Raven Software",59.99,0.7187990011034322,34438,Action,1,9.1,17,16,game,0,1,40+
+732430,Superflight,GrizzlyGames,2.99,0.9643179765130985,11070,Action|Casual|Indie|Racing|Sports,5,9.08,0,5,game,0,0,0-5
+521890,Hello Neighbor,Dynamic Pixels,29.99,0.8816474559230134,27849,Adventure|Indie|Strategy,3,9.0,0,6,game,0,0,20-40
+240720,Getting Over It with Bennett Foddy,Bennett Foddy,7.99,0.8262805649241147,75904,Action,1,9.0,0,6,game,0,0,5-10
+285900,Gang Beasts,"Boneloaf, Rocket Science",19.99,0.8600675238847784,55684,Action|Adventure|Casual|Indie|Simulation,5,8.99,0,12,game,0,0,10-20
+557600,Gorogoa,Buried Signal,14.99,0.9748263888888888,19584,Adventure|Casual|Indie,3,8.98,0,5,game,0,0,10-20
+578080,PUBG: BATTLEGROUNDS,PUBG Corporation,0.0,0.6054138376490786,2741087,Action|Adventure|Massively Multiplayer|Free To Play,4,8.96,13,11,game,0,1,free
+700330,SCP: Secret Laboratory,Northwood Studios,0.0,0.9101472477933896,237355,Action|Casual|Indie|RPG|Free To Play,5,8.94,0,7,game,0,0,free
+670290,Real Pool 3D - Poolians,Poolians.com,0.0,0.7583001328021248,20331,Action|Casual|Indie|Massively Multiplayer|Simulation|Sports|Strategy|Free To Play,8,8.92,0,10,game,0,0,free
+650700,Yume Nikki,kikiyama,0.0,0.9428387334315169,10864,Adventure|Casual|Indie|Free To Play,4,8.91,0,3,game,0,0,free
+504230,Celeste,"Maddy Makes Games Inc., Extremely OK Games, Ltd.",4.99,0.9742773349486951,135367,Action|Adventure|Indie,3,8.87,0,13,game,0,0,0-5
+589780,The Red Strings Club,Deconstructeam,14.99,0.9324449953517199,12908,Adventure|Indie,2,8.87,0,4,game,0,0,10-20
+678950,DRAGON BALL FighterZ,Arc System Works,59.99,0.9095255276925852,55430,Action,1,8.86,0,15,game,0,0,40+
+626690,Sword Art Online: Fatal Bullet,Dimps Corporation,19.99,0.7911122593980106,15482,Action|RPG,2,8.79,0,11,game,0,0,10-20
+433850,Z1 Battle Royale,Daybreak Game Company,0.0,0.5589540169054767,202183,Action|Adventure|Free To Play|Massively Multiplayer,4,8.77,0,4,game,0,0,free
+552520,Far Cry 5,"Ubisoft Montreal, Red Storm, Ubisoft Shanghai, Ubisoft Toronto, Ubisoft Kiev",59.99,0.810743086245387,175592,Action|Adventure,2,8.7,17,11,game,0,1,40+
+814540,Changed,DragonSnow,4.99,0.8806569117737852,16197,Adventure|Indie|RPG,3,8.68,0,4,game,0,0,0-5
+767560,War Robots,MY.GAMES,0.0,0.6004937646388555,31594,Action|Free To Play,2,8.68,0,14,game,0,0,free
+824270,KovaaK's,KovaaK Games,9.99,0.9299320428336079,38848,Action|Indie|Simulation,3,8.68,0,7,game,0,0,5-10
+707010,Will To Live Online,AlphaSoft LLC,0.0,0.6908816555292089,18556,Indie|Massively Multiplayer|RPG|Free To Play|Early Access,5,8.67,0,8,game,1,0,free
+568220,Lobotomy Corporation | Monster Management Simulation,ProjectMoon,24.99,0.9434639983873037,54567,Indie|Simulation,2,8.66,0,2,game,0,0,20-40
+527230,For The King,IronOak Games,19.99,0.8716534931157572,31376,Adventure|Indie|RPG|Strategy,4,8.64,0,22,game,0,0,10-20
+743450,Monster Prom,Beautiful Glitch,11.99,0.9320490937169796,12303,Indie|Simulation,2,8.61,0,13,game,0,0,10-20
+242760,The Forest,Endnight Games Ltd,19.99,0.9557285763227822,586699,Action|Adventure|Indie|Simulation,4,8.61,0,10,game,0,0,10-20
+444090,Paladins,Evil Mojo Games,0.0,0.8505214368482039,345200,Action|Adventure|Massively Multiplayer|Strategy|Free To Play,5,8.58,0,11,game,0,0,free
+440900,Conan Exiles Enhanced,"Funcom, Inflexion Games",19.99,0.7903700301634786,80561,Action|Adventure|Massively Multiplayer|RPG|Simulation|Strategy,6,8.58,0,13,game,0,0,10-20
+609320,FAR: Lone Sails,Okomotive,14.99,0.9529202394434557,24724,Action|Adventure|Indie,3,8.56,0,11,game,0,0,10-20
+445980,Wizard of Legend,Contingent99,15.99,0.9115344768044203,17374,Action|Adventure|Indie,3,8.56,0,18,game,0,0,10-20
+761890,Albion Online,Sandbox Interactive GmbH,0.0,0.783520622829383,95307,Massively Multiplayer|RPG|Free To Play,3,8.56,0,13,game,0,0,free
+613100,House Flipper,Empyrean,2.49,0.9400300816501934,93080,Action|Adventure|Casual|Indie|Massively Multiplayer|Simulation|Strategy,7,8.56,0,8,game,0,0,0-5
+570940,DARK SOULS: REMASTERED,"QLOC, FromSoftware, Inc.",19.99,0.9222591618988711,103472,Action,1,8.54,17,8,game,0,1,10-20
+606150,Moonlighter,Digital Sun,19.99,0.824803713679867,17449,Action|Adventure|Casual|Indie|Massively Multiplayer|RPG|Simulation|Free To Play,8,8.53,0,9,game,0,0,10-20
+531510,Just Shapes & Beats,Berzerk Studio,11.99,0.9758996639068777,24398,Action|Indie,2,8.52,0,18,game,0,0,10-20
+884660,CRSED: F.O.A.D.,"Darkflow Software, Matter Team",0.0,0.7874941718903797,38606,Action|Massively Multiplayer|Free To Play,3,8.48,0,9,game,0,0,free
+228380,Wreckfest,Bugbear,29.99,0.8749881617577422,31677,Action|Indie|Racing|Simulation|Sports,5,8.48,0,11,game,0,0,20-40
+646910,The Crew 2,Ivory Tower,8.99,0.7884371614925442,86778,Action|Massively Multiplayer|Racing,3,8.44,0,13,game,0,0,5-10
+731490,Crash Bandicoot N. Sane Trilogy,"Vicarious Visions, Iron Galaxy Studios",39.99,0.9223054687039113,16951,Action,1,8.44,0,8,game,0,0,20-40
+588650,Dead Cells,Motion Twin,12.49,0.9700368368419053,157994,Action|Adventure|Indie,3,8.34,0,10,game,0,0,10-20
+285920,TerraTech,Payload Studios,24.99,0.9253299932556123,20758,Action|Indie,2,8.33,0,11,game,0,0,20-40
+728880,Overcooked! 2,"Ghost Town Games Ltd., Team17",24.99,0.9076762004473421,63039,Action|Casual|Indie,3,8.33,0,18,game,0,0,20-40
+914620,Mist Survival,Dimension 32 Entertainment,8.24,0.7563256724425433,13793,Action|Adventure|Indie|Simulation|Early Access,5,8.31,0,2,game,1,0,5-10
+702670,Donut County,Ben Esposito,12.99,0.9207533759772566,11256,Adventure|Casual|Indie,3,8.28,0,7,game,0,0,10-20
+535930,Two Point Hospital,Two Point Studios,29.99,0.9269939565768858,26806,Indie|Simulation,2,8.27,0,7,game,0,0,20-40
+764790,The Messenger,Sabotage,19.99,0.9256974495902771,10861,Action|Indie,2,8.27,0,7,game,0,0,10-20
+750920,Shadow of the Tomb Raider: Definitive Edition,"Eidos-Montréal, Crystal Dynamics, Nixxes, Feral Interactive (Mac), Feral interactive (Linux)",39.99,0.8479790541646212,73332,Action|Adventure,2,8.23,17,13,game,0,1,20-40
+880940,Pummel Party,Rebuilt Games,14.99,0.889077763911004,46474,Action|Casual|Indie,3,8.21,0,15,game,0,0,10-20
+368340,CrossCode,Radical Fish Games,19.99,0.9192711475805478,16574,Action|Adventure|Indie|RPG,4,8.21,0,7,game,0,0,10-20
+332950,Dark Deception,Glowstick Entertainment,0.0,0.8813778604350287,24734,Action|Adventure|Indie|Free To Play,4,8.2,0,5,game,0,0,free
+736190,Chinese Parents,墨鱼玩游戏,5.49,0.912021951637798,23324,Casual|Indie|RPG|Simulation,4,8.19,0,5,game,0,0,5-10
+812140,Assassin's Creed Odyssey,"Ubisoft Quebec, Ubisoft Montreal, Ubisoft Bucharest, Ubisoft Singapore, Ubisoft Montpellier, Ubisoft Kiev, Ubisoft Shanghai",59.99,0.8901579155378121,174587,Action|Adventure|RPG,3,8.17,17,18,game,0,1,40+
+294100,RimWorld,Ludeon Studios,34.99,0.9786432278712681,213094,Indie|Simulation|Strategy,3,8.14,0,13,game,0,0,20-40
+704850,Thief Simulator,Noble Muffins,19.99,0.8817534478651031,37777,Action|Adventure|Indie|Simulation,4,8.08,0,5,game,0,0,10-20
+688420,Bad North: Jotunn Edition,"Plausible Concept, Oskar Stålberg",14.99,0.9377274885266657,12638,Action|Indie|Simulation,3,8.06,0,6,game,0,0,10-20
+431960,Wallpaper Engine,Wallpaper Engine Team,4.99,0.9753594498311442,960287,Casual|Indie|Animation & Modeling|Design & Illustration|Photo Editing|Utilities,6,8.06,0,5,game,0,0,0-5
+847370,Sunset Overdrive,"Insomniac Games, Blind Squirrel Games",19.99,0.9062781370221822,12217,Action|Adventure,2,8.06,0,7,game,0,0,10-20
+945360,Among Us,Innersloth,4.99,0.923523293041882,666229,Casual,1,8.06,0,15,game,0,0,0-5
+962400,Granny,DVloper,7.99,0.9444974416789524,11531,Adventure|Indie,2,8.05,0,2,game,0,0,5-10
+392160,X4: Foundations,Egosoft,49.99,0.7968503330638019,25971,Action|Simulation|Strategy,3,8.02,0,18,game,0,0,40+
+760060,Mutant Year Zero: Road to Eden,The Bearded Ladies,10.49,0.8988797610156833,13390,RPG|Strategy,2,8.01,0,8,game,0,0,10-20
+424030,War of Rights,Campfire Games,29.99,0.886573734409391,13630,Action|Indie|Massively Multiplayer|Simulation|Strategy|Early Access,6,8.01,0,12,game,1,0,20-40
+233860,Kenshi,Lo-Fi Games,11.99,0.9554073911174642,100039,Action|Indie|RPG|Simulation|Strategy,5,8.0,0,5,game,0,0,10-20
+701160,Kingdom Two Crowns,"Fury Studios, Coatsink",3.99,0.9011047754811119,33672,Adventure|Indie|Simulation|Strategy,4,7.99,0,16,game,0,0,0-5
+519860,DUSK,David Szymanski,19.99,0.9705604746280732,22249,Action|Indie,2,7.99,0,11,game,0,0,10-20
+683320,GRIS,Nomada Studio,14.99,0.960658099872443,84668,Adventure|Indie,2,7.98,0,10,game,0,0,10-20
+994280,Gujian3(古剑奇谭三),"上海烛龙信息科技有限公司, Aurogon Shanghai",29.99,0.8571288895407103,40911,RPG,1,7.98,0,5,game,0,0,20-40
+299740,Miscreated,Entrada Interactive LLC,29.99,0.6662180934189964,23036,Action|Adventure|Indie|Massively Multiplayer|RPG|Simulation|Strategy,7,7.97,0,9,game,0,0,20-40
+834910,ATLAS,"Grapeshot Games, Instinct Games",9.89,0.4646157161714394,37121,Action|Adventure|Massively Multiplayer|RPG|Early Access,5,7.96,0,11,game,1,0,5-10
+993090,Lossless Scaling,THS,6.99,0.9059212198221093,39350,Utilities,1,7.94,0,0,game,0,0,5-10
+991780,Notes of Soul,（Hong Kong）GKD Game Studio,29.99,0.7368862778010911,14298,Action|Adventure|Casual|Indie|Massively Multiplayer|Racing|RPG|Strategy|Early Access,9,7.89,0,9,game,1,0,20-40
+646570,Slay the Spire,Mega Crit,6.24,0.9742828576435058,194034,Indie|Strategy,2,7.87,0,18,game,0,0,5-10
+621060,PC Building Simulator,"Claudiu Kiss, The Irregular Corporation",19.99,0.9361455200018948,42221,Indie|Simulation,2,7.85,0,9,game,0,0,10-20
+361420,ASTRONEER,System Era Softworks,29.99,0.919998663581768,119723,Adventure|Indie,2,7.84,0,11,game,0,0,20-40
+939960,Far Cry New Dawn,"Ubisoft Montreal, Ubisoft Kiev, Ubisoft Shanghai",39.99,0.7502452483139178,32620,Action|Adventure,2,7.81,17,15,game,0,1,20-40
+967050,Pacify,Shawn Hitchcock,4.99,0.8675552862768858,33010,Action|Adventure|Casual|Indie|Strategy,5,7.79,0,12,game,0,0,0-5
+690790,DiRT Rally 2.0,Codemasters,19.99,0.8964479077063199,39526,Racing|Simulation|Sports,3,7.78,0,10,game,0,0,10-20
+851100,Touhou Luna Nights,"Team Ladybug, WSS playground",17.99,0.97261458633612,13876,Action|Adventure|Indie,3,7.78,0,6,game,0,0,10-20
+244850,Space Engineers,Keen Software House,19.99,0.8964388816387867,101148,Action|Indie|Simulation|Strategy,4,7.77,0,12,game,0,0,10-20
+858810,Dawn of Man,Madruga Works,12.49,0.8688419705694178,17193,Indie|Simulation|Strategy,3,7.77,0,4,game,0,0,10-20
+736260,Baba Is You,Hempuli Oy,14.99,0.9786373047242612,21252,Indie,1,7.74,0,12,game,0,0,10-20
+704270,Generation Zero,Systemic Reaction™,3.24,0.7567069424534097,29298,Action|Adventure,2,7.7,0,9,game,0,0,0-5
+942970,Unheard - Voices of Crime,NEXT Studios,6.99,0.9585624760199514,31276,Indie|RPG|Simulation,3,7.7,0,3,game,0,0,5-10
+492720,Tropico 6,"Limbic Entertainment, Realmforge Studios",9.99,0.8794382749863054,20081,Simulation|Strategy,2,7.69,13,13,game,0,1,5-10
+1046030,ISLANDERS,"Coatsink, GrizzlyGames, Stage Clear Studios",1.24,0.9439246545634797,16139,Casual|Indie|Strategy,3,7.68,0,5,game,0,0,0-5
+813630,Supraland,Supra Games,19.99,0.959217611656636,12628,Action|Adventure|Indie|RPG,4,7.67,0,6,game,0,0,10-20
+751780,Forager,HopFrog,19.99,0.8996113084086016,35761,Action|Adventure|Indie|Simulation,4,7.64,0,12,game,0,0,10-20
+916440,Anno 1800,Ubisoft Mainz,59.99,0.8175383405426662,30516,Simulation|Strategy,2,7.64,0,9,game,0,0,40+
+460950,Katana ZERO,Askiisoft,14.99,0.9796165761235577,66819,Action|Indie,2,7.64,0,9,game,0,0,10-20
+976310,Mortal Kombat 11,"NetherRealm Studios, QLOC, Shiver",4.99,0.8857396631631689,87817,Action,1,7.62,18,21,game,0,1,0-5
+706990,BLOCKPOST,Skullcap Studios,0.0,0.7472601071602533,16424,Action|Indie|Free To Play,3,7.62,0,5,game,0,0,free
+844870,KurtzPel,KOG,0.0,0.6034711768352077,33879,Action|Free To Play|Early Access,3,7.61,0,9,game,1,0,free
+629760,MORDHAU,Triternion,29.99,0.8028474798167139,91660,Action|Indie,2,7.61,0,14,game,0,0,20-40
+1061090,Jump King,Nexile,12.99,0.9015672477210939,12506,Action|Adventure|Indie,3,7.6,0,8,game,0,0,10-20
+681280,Descenders,RageSquid,24.99,0.9528292682926829,20500,Action|Racing|Sports,3,7.59,0,12,game,0,0,20-40
+620980,Beat Saber,Beat Games,19.99,0.9554048265029274,70030,Indie,1,7.55,0,8,game,0,0,10-20
+677620,Splitgate: Arena Warfare,1047 Games,0.0,0.9138182774538166,110267,Action|Free To Play|Indie,3,7.54,0,10,game,0,0,free
+774861,Project Winter,Other Ocean Interactive,9.99,0.8450168300892726,13666,Action|Adventure|Casual|Indie|Strategy,5,7.54,0,14,game,0,0,5-10
+489520,Minion Masters,BetaDwarf,0.0,0.8938536376430276,65372,Action|Adventure|Indie|RPG|Strategy|Free To Play,6,7.54,0,14,game,0,0,free
+812810,missed messages.,Angela He,0.0,0.960448717948718,15600,Casual|Indie|Simulation|Free To Play,4,7.52,0,2,game,0,0,free
+641320,Cooking Simulator,Big Cheese Studio,4.99,0.848603133887247,17933,Casual|Simulation,2,7.5,0,6,game,0,0,0-5
+314650,SpaceEngine,Cosmographic Software,29.99,0.9623535126601493,16469,Casual|Indie|Simulation|Early Access,4,7.49,0,7,game,1,0,20-40
+774171,Muse Dash,peropero,2.99,0.9150946704067321,114080,Action|Casual|Indie,3,7.47,0,7,game,0,0,0-5
+692850,Bloodstained: Ritual of the Night,ArtPlay,39.99,0.9331415766413592,29899,Action|Adventure|RPG,3,7.47,0,22,game,0,0,20-40
+557340,My Friend Pedro,DeadToast Entertainment,19.99,0.9571011909584379,24686,Action|Indie,2,7.47,0,9,game,0,0,10-20
+644930,They Are Billions,Numantian Games,29.99,0.8507825264425144,46516,Strategy,1,7.47,0,10,game,0,0,20-40
+550650,Black Squad,"VALOFE, NS STUDIO",0.0,0.7580237787223557,81165,Action|Free To Play,2,7.45,0,5,game,0,0,free
+512900,Streets of Rogue,Matt Dabrowski,19.99,0.9621933621933622,17325,Action|Adventure|Indie|RPG,4,7.41,0,27,game,0,0,10-20
+744900,Dead Frontier 2,Creaky Corpse Ltd,0.0,0.6977579413508141,28679,Action|Indie|Massively Multiplayer|RPG|Free To Play,5,7.4,0,11,game,0,0,free
+1118200,People Playground,mestiez,9.99,0.9745996413367637,302791,Action|Casual|Indie|Simulation,4,7.38,0,6,game,0,0,5-10
+1012880,60 Seconds! Reatomized,Robot Gentleman,9.99,0.9453502091601416,18646,Adventure|Casual|Indie|Simulation|Strategy,5,7.37,0,6,game,0,0,5-10
+1055540,A Short Hike,adamgryu,7.99,0.9915366574895483,19614,Adventure|Indie,2,7.36,0,11,game,0,0,5-10
+617290,Remnant: From the Ashes,Gunfire Games,39.99,0.8460281206127025,47723,Action|Adventure|RPG,3,7.3,17,11,game,0,1,20-40
+1017900,Age of Empires: Definitive Edition,"World's Edge, Forgotten Empires, Tantalus",19.99,0.8438923395445135,14490,Strategy,1,7.3,0,11,game,0,0,10-20
+330020,Children of Morta,Dead Mage,21.99,0.8869471991423211,18655,Action|Adventure|Indie|RPG,4,7.26,0,15,game,0,0,20-40
+1151630,House of 1000 Doors: Family Secrets,Five BN,6.99,0.9738562091503268,153,Adventure|Casual|Indie,3,7.26,0,3,game,0,0,5-10
+815370,Green Hell,Creepy Jar,24.99,0.8486918338720497,81985,Action|Adventure|Indie|Simulation,4,7.26,0,17,game,0,0,20-40
+996580,Spyro Reignited Trilogy,"Toys for Bob, Iron Galaxy Studios",39.99,0.9291628975019136,14371,Action|Adventure,2,7.26,0,9,game,0,0,20-40
+1144030,Pesterquest,"What Pumpkin Games, Inc.",11.99,0.91800878477306,1366,Adventure|Indie|RPG,3,7.26,0,11,game,0,0,10-20
+1140570,A Street Cat's Tale,feemodev,4.99,0.9302325581395349,301,Adventure|Indie|Simulation,3,7.26,0,5,game,0,0,0-5
+1148400,Blooming Nightshade,Nightshade,0.0,0.8448275862068966,232,Adventure|Casual|Indie|Free To Play,4,7.25,0,5,game,0,0,free
+1097840,Gears 5,The Coalition,29.99,0.7216547497446374,21538,Action|Adventure,2,7.24,17,18,game,0,1,20-40
+606880,GreedFall,Spiders,34.99,0.7591876208897486,18612,RPG,1,7.24,0,5,game,0,0,20-40
+1140610,Death Live,橘子班,0.99,0.8573667711598746,638,Adventure|Casual|Indie,3,7.24,0,3,game,0,0,0-5
+585420,Trailmakers,Flashbulb,24.99,0.9236922549495757,35003,Action|Adventure|Indie|Racing|Simulation,5,7.22,0,18,game,0,0,20-40
+1142500,Fun with Ragdolls: The Game,Jadon Barnes,14.99,0.9045606229143492,4495,Action|Indie|Simulation,3,7.22,0,3,game,0,0,10-20
+1145020,Break Arcade Games Out,"Dan Zaidan, Gamecraft Studios",0.0,0.9372197309417041,223,Action|Casual|Free To Play|Indie,4,7.21,0,2,game,0,0,free
+1141650,Crowd Simulator,"ZHANG FAN, SHEN JIAWEI",2.99,0.7057356608478803,401,Casual|Indie|Simulation,3,7.21,0,4,game,0,0,0-5
+1146100,The Rising of the Shield Hero : Relive The Animation,KADOKAWA CORPORATION,15.99,0.7555555555555555,270,Indie|RPG,2,7.21,0,3,game,0,0,10-20
+1155590,Warplanes: WW1 Sky Aces,Home Net Games,0.0,0.8370044052863436,681,Action|Indie|Free To Play,3,7.21,0,5,game,0,0,free
+1147750,Fishy,keron veal,0.0,0.9361851332398317,1426,Action|Adventure|Casual|Free To Play|Indie,5,7.21,0,3,game,0,0,free
+678960,CODE VEIN,Bandai Namco Studios,59.99,0.8309816936088213,46705,Action|RPG,2,7.2,16,10,game,0,1,40+
+1017180,The Long Drive,Genesz,15.99,0.88447014396979,50844,Action|Adventure|Casual|Indie|Simulation|Early Access,6,7.2,0,3,game,1,0,10-20
+1121910,"I Love You, Colonel Sanders! A Finger Lickin’ Good Dating Simulator",Psyop,0.0,0.9166404034037189,12692,Casual|Indie|Simulation,3,7.2,0,4,game,0,0,free
+1093910,Tales of the Black Forest,拾英工作室,3.99,0.9749115900447054,14987,Adventure|Indie|RPG,3,7.2,0,5,game,0,0,0-5
+1127400,Mindustry,AnukenDev,9.99,0.9583154107848121,25573,Strategy,1,7.2,0,13,game,0,0,5-10
+1149660,Seek Girl Ⅱ,DSGame,1.99,0.8104602510460251,2390,Casual|Indie,2,7.19,0,4,game,0,0,0-5
+1162560,"Ciconia When They Cry - Phase 1: For You, the Replaceable Ones",07th Expansion,39.99,0.9192307692307692,520,Adventure,1,7.18,0,5,game,0,0,20-40
+1147690,NGU IDLE,4G,0.0,0.9553877831159918,13113,Adventure|Indie|Simulation|Free To Play,4,7.18,0,6,game,0,0,free
+1085660,Destiny 2,Bungie,0.0,0.7876601492597862,665551,Action|Adventure|Free To Play,3,7.18,0,15,game,0,0,free
+1160870,Dinosaur Hunting Patrol 3D Multiplayer Online,Vicente Rosell Roig,0.0,0.8351648351648352,182,Action|Adventure,2,7.17,0,7,game,0,0,free
+1161160,talesshop puzzle 테일즈샵 퍼즐,"TALESSHOP Co., Ltd.",0.0,0.9310344827586207,348,Casual|Indie|Free To Play,3,7.17,0,4,game,0,0,free
+655500,MX Bikes,PiBoSo,34.99,0.9445197678832908,36878,Racing|Simulation|Sports|Early Access,4,7.17,0,8,game,1,0,20-40
+1141100,Lilitales,TUNNEL No.73,19.99,0.8739770867430442,611,Indie|RPG,2,7.16,0,3,game,0,0,10-20
+1022450,War Selection,Glyph Worlds,0.0,0.8500708983234632,23978,Indie|Massively Multiplayer|Strategy|Free To Play|Early Access,5,7.16,0,6,game,1,0,free
+1147030,The Terrible Old Man,Cloak and Dagger Games,0.0,0.8907801418439716,705,Adventure|Indie|Free To Play,3,7.16,0,3,game,0,0,free
+1151080,Legend of Keepers: Prologue,Goblinz Studio,0.0,0.9226890756302522,2380,Free To Play|Indie|RPG|Strategy,4,7.16,0,5,game,0,0,free
+1156250,Exorcism of the Legion (Last Rites) VR,"LegionVR LLC, Fun Train Inc.",24.99,0.772972972972973,185,Action|Adventure|Indie|Simulation,4,7.16,0,6,game,0,0,20-40
+965200,Walking Zombie 2,Alda Games,0.0,0.8742946242946243,13468,Action|Adventure|Indie|RPG,4,7.16,0,6,game,0,0,free
+632470,Disco Elysium - The Final Cut,ZA/UM,9.99,0.9260250222966834,119973,RPG,1,7.15,0,11,game,0,0,5-10
+1165170,Morok,Varoi games,0.0,0.8016528925619835,121,Adventure|Casual|Free To Play|Indie,4,7.15,0,2,game,0,0,free
+1156590,Morels: The Hunt,Abrams Studios,19.99,0.8593155893536122,263,Adventure|Casual|Indie|Simulation,4,7.15,0,5,game,0,0,10-20
+1140440,OMON Simulator,"Ukrainian Bears, Hideo Milos",0.49,0.7391465677179963,2695,Action|Adventure|Indie|RPG|Simulation|Strategy,6,7.14,0,4,game,0,0,0-5
+1166580,Best Plumber,High and Wide,29.99,0.7457627118644068,118,Casual|Indie|Simulation,3,7.14,0,4,game,0,0,20-40
+1157750,CATGIRL LOVER 2,CUTE ANIME GIRLS,1.99,0.7551487414187643,437,Adventure|Casual|Indie|RPG,4,7.14,0,5,game,0,0,0-5
+1164390,Haunted Gas Station,JubleLemonSeed,0.0,0.7661691542288557,1206,Casual|Free To Play|Indie,3,7.14,0,2,game,0,0,free
+1158290,Mini Words - minimalist puzzle,Mens Sana Interactive,1.99,0.9451219512195121,164,Casual|Indie,2,7.12,0,6,game,0,0,0-5
+1162520,Richman10,"Softstar Technology (Beijing) Co.,Ltd",13.99,0.5181740614334471,11720,Casual|Strategy,2,7.12,0,9,game,0,0,10-20
+1151720,Scp: Resonance,Эмиль Шагапов,0.0,0.6826347305389222,167,Adventure|Free To Play|Indie|Early Access,4,7.12,0,2,game,1,0,free
+1164850,Sinking Simulator,Wicpar,0.99,0.8097281831187411,699,Casual|Indie|Simulation,3,7.12,0,2,game,0,0,0-5
+1169490,Interactive Horror Stories,Aslan Game Studio,0.0,0.695364238410596,151,Adventure|Free To Play|Indie,3,7.12,0,3,game,0,0,free
+1146510,Deep Sleep Trilogy,scriptwelder,4.99,0.9734411085450346,866,Adventure|Indie,2,7.12,0,3,game,0,0,0-5
+1171240,Reiko's Fragments,Pixel Canvas Inc,4.99,0.66,150,Action|Indie|Early Access,3,7.11,0,8,game,1,0,0-5
+1170880,Grimm's Hollow,ghosthunter,0.0,0.9852431145868752,14705,Adventure|Free To Play|Indie|RPG,4,7.1,0,4,game,0,0,free
+1142220,Beat Aim - Rhythm FPS Trainer,Kamyker,14.99,0.8962264150943396,212,Action|Indie|Simulation|Early Access,4,7.1,0,10,game,1,0,10-20
+1156000,Raindancer,Strange Creatures Studio LLC,0.99,0.8741258741258742,286,Action|Adventure|Indie|RPG,4,7.1,0,11,game,0,0,0-5
+1168660,Barro 2020,SC Jogos,4.99,0.8498975409836066,1952,Casual|Indie|Racing|Simulation|Sports,5,7.1,0,12,game,0,0,0-5
+1170970,Marbles on Stream,Pixel by Pixel Studios Inc.,0.0,0.8570219966159053,2364,Casual|Indie|Massively Multiplayer|Racing|Simulation|Free To Play,6,7.09,0,10,game,0,0,free
+1141220,DemonCrawl,Therefore Games,14.99,0.7625607779578606,1234,Adventure|Indie|RPG|Strategy,4,7.09,0,8,game,0,0,10-20
+1172980,绮罗四时谭,EveRecord,0.0,0.9608695652173913,460,Adventure|Free To Play|Indie|RPG,4,7.09,0,2,game,0,0,free
+1147970,Abode 2,Overflow,14.99,0.8264462809917356,121,Adventure,1,7.08,0,4,game,0,0,10-20
+1153130,Wurroom,Michael Rfdshir,0.0,0.935361216730038,789,Adventure|Casual|Indie|Free To Play,4,7.08,0,3,game,0,0,free
+1158470,Voxelgram,Procedural Level,9.99,0.9826086956521739,690,Casual|Indie|Strategy,3,7.08,0,22,game,0,0,5-10
+1148450,Detective Jackie - Mystic Case,"Old Skull Games, GameHouse",15.99,0.9504132231404959,121,Adventure|Casual|Strategy,3,7.08,0,3,game,0,0,10-20
+1172310,Mona Lisa: Beyond The Glass,"Emissive, HTC VIVE",0.0,0.9349593495934959,123,Education,1,7.08,0,2,game,0,0,free
+1148650,The Legend of Bum-Bo,"Edmund McMillen, James Interactive, Ridiculon",14.99,0.8045855379188712,5670,Adventure|Indie|Strategy,3,7.07,0,3,game,0,0,10-20
+1151390,Putin Life,PutinDevTeam,0.99,0.9246231155778895,199,Action|Adventure|Casual|Indie|RPG|Simulation|Strategy,7,7.07,0,3,game,0,0,0-5
+1141290,Tactical Nexus,Team-Tactical Nexus,0.0,0.9386973180076629,261,Indie|RPG|Simulation|Strategy|Free To Play,5,7.07,0,6,game,0,0,free
+1156730,Holy Knight Luviria,Daijyobi Institute,19.99,0.7781818181818182,275,Indie|RPG,2,7.06,0,3,game,0,0,10-20
+813780,Age of Empires II: Definitive Edition,"World's Edge, Forgotten Empires, CaptureAge, Tantalus Media, Wicked Witch, Feral Interactive",34.99,0.9500370919881306,161760,Strategy,1,7.06,0,23,game,0,0,20-40
+1159500,Ghost Files 2: Memory of a Crime,Brave Giant LTD,14.99,0.8201438848920863,139,Adventure|Casual,2,7.06,0,5,game,0,0,10-20
+1144170,Warhammer: Chaos And Conquest,Hunted Cow Games,0.0,0.5408496732026143,1224,Massively Multiplayer|Simulation|Strategy|Free To Play,4,7.05,0,7,game,0,0,free
+1155120,The Magician's Research,Mad Labyrinth Studios LLC,0.0,0.5833333333333334,264,Adventure|Casual|Free To Play|Indie|RPG|Strategy,6,7.05,0,5,game,0,0,free
+1160360,Miscreation: Evolve Your Creature!,Chronicle Games Ltd,9.99,0.6046511627906976,215,Adventure|Indie,2,7.05,0,3,game,0,0,5-10
+1168880,MOLEK-SYNTEZ,Zachtronics,9.99,0.9150943396226415,530,Indie|Simulation,2,7.05,0,5,game,0,0,5-10
+1144110,Open World Game: the Open World Game,Morning Person Games,0.0,0.9287682014954742,2541,Adventure|Indie|RPG|Simulation|Free To Play,5,7.05,0,5,game,0,0,free
+1147500,A Gay's Life,橙光游戏,2.99,0.9540636042402827,283,Adventure|Casual|Indie|RPG|Strategy,5,7.05,0,2,game,0,0,0-5
+1165380,To Be Headed Or Not To Be,Fruits of Yggdrasil Studio,0.0,0.5851528384279476,229,Adventure|Casual|Indie,3,7.04,0,5,game,0,0,free
+1163910,Brass Brigade,Henry Kucab,14.99,0.9145454545454546,550,Action|Indie,2,7.04,0,2,game,0,0,10-20
+1180380,Stay Out,MOBITECH LLC,0.0,0.6972602739726027,32120,Action|Indie|Massively Multiplayer|RPG|Free To Play|Early Access,6,7.03,0,7,game,1,0,free
+1165860,6.0,Tamerlan Satualdypov,0.99,0.9021164021164021,378,Casual,1,7.03,0,6,game,0,0,0-5
+1170200,Ope,Campus ADN 2018-2019,0.0,0.782608695652174,138,Action|Adventure|Indie|Free To Play,4,7.02,0,4,game,0,0,free
+792220,Paunch,Kozhakov,0.0,0.8886824174851783,11301,Action|Indie|Massively Multiplayer|RPG|Sports|Free To Play,6,7.01,0,9,game,0,0,free
+1161270,Freud Gate,Sailors Moon Studios,0.0,0.8023809523809524,420,Casual|Indie|RPG,3,7.01,0,4,game,0,0,free
+1171310,Valakas Story,BRUTAL SOFTWARE,0.99,0.8150217256362507,1611,Action|Adventure|Casual,3,7.01,0,4,game,0,0,0-5
+1159540,Fear the Dark Unknown,Dreamlight Games Studios SL,29.99,0.6418918918918919,148,Action|Adventure|Indie,3,7.01,0,4,game,0,0,20-40
+976730,Halo: The Master Chief Collection,"343 Industries, Splash Damage, Ruffian Games, Bungie, Saber Interactive",39.99,0.9204591486652943,241926,Action,1,7.01,18,17,game,0,1,20-40
+1174180,Red Dead Redemption 2,Rockstar Games,14.99,0.9276107777359106,889055,Action|Adventure,2,7.01,17,11,game,0,1,10-20
+1158690,Uncharted Ocean,HiRabbitgame,4.99,0.7031802120141343,566,Action|Adventure|Casual|Indie|RPG|Simulation|Strategy,7,7.0,0,4,game,0,0,0-5
+1161190,Natsu no Iro no Nostalgia,MOONSTONE,8.99,0.9101123595505618,445,Adventure|Casual,2,7.0,0,5,game,0,0,5-10
+1163600,Omega Labyrinth Life,Matrix,59.99,0.650375939849624,266,RPG,1,6.99,0,7,game,0,0,40+
+1066780,Transport Fever 2,Urban Games,39.99,0.8973335751859242,27565,Casual|Indie|Simulation|Strategy,4,6.99,0,7,game,0,0,20-40
+393420,Hurtworld,Bankroll Studios,24.99,0.7621104336043361,23616,Action|Adventure|Simulation,3,6.99,0,5,game,0,0,20-40
+1148510,Pretty Angel,GirlGames,0.69,0.9201640896181761,3169,Casual|Indie|RPG|Simulation,4,6.98,0,5,game,0,0,0-5
+1160330,Fight of Animals,Digital Crafter,9.99,0.9292929292929293,396,Action|Casual|Indie|Sports,4,6.97,0,9,game,0,0,5-10
+1155980,Princess Maker ~Faery Tales Come True~ (HD Remake),"CFK Co., Ltd.",29.99,0.6,255,Simulation,1,6.96,0,4,game,0,0,20-40
+1170370,Whimsy,Madison Karrh,0.0,0.9436201780415431,337,Adventure|Casual|Indie,3,6.96,0,2,game,0,0,free
+1167570,PROJECT: RUN,JaredGames,0.0,0.8411214953271028,107,Action|Casual|Free To Play|Racing,4,6.93,0,2,game,0,0,free
+1168470,千面 Melancholy Love,白露社,4.99,0.9434947768281101,2106,Adventure|Casual|Indie|RPG|Simulation,5,6.93,0,4,game,0,0,0-5
+1178490,港詭實錄ParanormalHK,Ghostpie Studio,12.99,0.8932773109243698,19040,Adventure|Indie,2,6.92,0,3,game,0,0,10-20
+1169020,Dark Fall: Ghost Vigil,Darkling Room,10.99,0.8936170212765957,141,Adventure|Indie,2,6.91,0,4,game,0,0,10-20
+544920,Darwin Project,Scavengers Studio,0.0,0.817038121576921,18441,Action|Indie|Free To Play,3,6.9,0,6,game,0,0,free
+1163590,Bullet Girls Phantasia,SHADE Inc.,29.99,0.8285322359396433,729,Action,1,6.89,0,6,game,0,0,20-40
+1171370,The Supper,White Blanket Games,0.0,0.9848956019546868,4502,Adventure|Casual|Indie|Free To Play,4,6.86,0,7,game,0,0,free
+1162930,Split or Steal,Rootpew,0.0,0.7694235588972431,1197,Casual|Free To Play|Simulation,3,6.85,0,5,game,0,0,free
+1167950,Vampire's Fall: Origins,Early Morning Studio,12.99,0.7879890809827116,1099,Indie|RPG,2,6.85,0,5,game,0,0,10-20
+1147450,Divine Miko Koyori,Circle Poison,19.99,0.7567567567567568,555,Indie|RPG,2,6.85,0,4,game,0,0,10-20
+1159660,Moe Era,Comfy Company,0.0,0.8729729729729729,4810,Casual|Free To Play|Indie,3,6.84,0,6,game,0,0,free
+1162070,Nyakori's Rabbit Doll,赤瞳大白猫,2.99,0.9456598447424136,1417,Indie,1,6.84,0,6,game,0,0,0-5
+625960,Stoneshard,Ink Stains Games,18.74,0.7486095980735049,34882,Adventure|Indie|RPG|Strategy|Early Access,5,6.83,0,11,game,1,0,10-20
+1144860,Flying Sword,Meng Games,0.99,0.8490566037735849,106,Action|Casual|Indie|Racing|Simulation|Sports,6,6.82,0,6,game,0,0,0-5
+1167790,绝望监牢 / 絶望プリズン,STUDIO WASABI,0.0,0.7433962264150943,530,Adventure|Free To Play|Indie|RPG,4,6.81,0,3,game,0,0,free
+1150080,Azur Lane Crosswave,"IDEA FACTORY, COMPILE HEART, FELISTELLA",39.99,0.6864212616465557,6547,Action|Adventure|RPG,3,6.81,0,9,game,0,0,20-40
+1167450,DAEMON X MACHINA,Marvelous Inc.,49.99,0.8533204384268214,6204,Action,1,6.81,0,12,game,0,0,40+
+424370,Wolcen: Lords of Mayhem,WOLCEN Studio,19.99,0.558081297660592,61896,Action|Adventure|Indie|RPG,4,6.81,0,3,game,0,0,10-20
+1144400,Senren＊Banka,YUZUSOFT,34.99,0.984586136297163,34190,Adventure|Casual,2,6.81,0,8,game,0,0,20-40
+1102130,Florence,Mountains,5.99,0.931622231065128,15078,Adventure|Casual|Indie,3,6.81,0,6,game,0,0,5-10
+1166290,Death and Taxes,Placeholder Gameworks,12.99,0.8602959618760974,7974,Adventure|Casual|Indie|Simulation|Strategy,5,6.8,0,7,game,0,0,10-20
+346010,Besiege,Spiderling Studios,14.99,0.9517218515602337,48262,Indie|Simulation,2,6.8,0,13,game,0,0,10-20
+1128810,RISK: Global Domination,SMG Studio,0.0,0.7923457024754121,42094,Casual|Strategy|Free To Play,3,6.8,0,16,game,0,0,free
+420290,Blackwake,Mastfire Studios Pty Ltd,0.0,0.8067375206231056,26063,Action|Casual|Indie|Strategy|Free To Play,5,6.8,0,9,game,0,0,free
+1151120,Arrest of a stone Buddha,yeo,14.99,0.687960687960688,407,Action|Indie,2,6.78,0,5,game,0,0,10-20
+1146370,Master of Magic Classic,SimTex,5.99,0.9715447154471545,738,Strategy,1,6.78,0,2,game,0,0,5-10
+1156990,Return to Shironagasu Island, ONIMUSHI Hyogo,4.99,0.9333967649857279,4204,Adventure,1,6.77,0,5,game,0,0,0-5
+589290,Holdfast: Nations At War,Anvil Game Studios,9.99,0.9008881786762793,26909,Action|Indie|Massively Multiplayer|RPG|Simulation|Strategy,6,6.76,0,22,game,0,0,5-10
+362890,Black Mesa,Crowbar Collective,19.99,0.949397148825448,136435,Action|Adventure|Indie,3,6.75,0,17,game,0,0,10-20
+445220,Avorion,Boxelware,24.99,0.8993155893536122,13150,Action|Indie|Simulation,3,6.75,0,15,game,0,0,20-40
+1115690,"Yes, Your Grace",Brave At Night,19.99,0.8725,12800,Adventure|Casual|Indie|RPG|Simulation|Strategy,6,6.75,0,6,game,0,0,10-20
+1167320,Artificial Extinction,100Hr Games Inc,4.99,0.7375,240,Action|Adventure|Indie|RPG|Strategy,5,6.74,0,3,game,0,0,0-5
+495420,State of Decay 2: Juggernaut Edition,Undead Labs,29.99,0.835996185568735,59773,Action|RPG|Simulation,3,6.74,0,11,game,0,0,20-40
+1152810,Love with Kadyrov,Taxincrease,1.99,0.8395904436860068,293,Casual|Indie,2,6.74,0,4,game,0,0,0-5
+1161870,Epiphyllum in Love,#workshop,3.99,0.9805050952591936,2257,Adventure|Casual|Indie,3,6.73,0,4,game,0,0,0-5
+1148590,DOOM 64,"id Software, Nightdive Studios",4.99,0.9297337278106509,8112,Action,1,6.72,17,10,game,0,1,0-5
+627690,Idle Champions of the Forgotten Realms,Codename Entertainment Inc.,0.0,0.7696414447666755,15172,Action|Adventure|Indie|Strategy|Free To Play,5,6.7,0,6,game,0,0,free
+1150640,Yu-Gi-Oh! Legacy of the Duelist : Link Evolution,Other Ocean Emeryville,9.99,0.8250816788137723,3979,Simulation,1,6.7,13,10,game,0,1,5-10
+903950,Last Oasis,Donkey Crew,9.89,0.6352118188044222,20442,Action|Adventure|Indie|Massively Multiplayer|RPG|Early Access,6,6.7,0,7,game,1,0,5-10
+12210,Grand Theft Auto IV: The Complete Edition,"Rockstar North, Rockstar Toronto",19.99,0.8369695910335658,188793,Action|Adventure,2,6.7,17,5,game,0,1,10-20
+1168840,Project Oasis,大以巴狼艾斯,0.0,0.9252336448598131,214,Free To Play|Indie,2,6.69,0,4,game,0,0,free
+1151740,Prison Princess,qureate,19.99,0.8319088319088319,351,Adventure|Indie,2,6.68,0,4,game,0,0,10-20
+1149940,Lock 'n Load Tactical Digital: Core Game,Lock 'n Load Publishing,4.99,0.8219895287958116,573,Indie|Simulation|Strategy|Early Access,4,6.68,0,11,game,1,0,0-5
+1144440,UnderParty,SekaiFrieden,2.79,0.8588957055214724,815,Action|Adventure|Indie,3,6.68,0,6,game,0,0,0-5
+544810,KARDS - The WWII Card Game,1939 Games,0.0,0.6780611764705883,53125,Casual|Indie|Strategy|Free To Play,4,6.64,0,7,game,0,0,free
+682990,Drug Dealer Simulator,Byterunners,19.99,0.8593077132733715,18345,Action|Adventure|Indie|Simulation,4,6.64,0,2,game,0,0,10-20
+1149440,Dragon Marked For Death,"INTI CREATES CO., LTD.",13.99,0.7686116700201208,994,Action|RPG,2,6.63,0,8,game,0,0,10-20
+746850,Cloudpunk,ION LANDS,19.99,0.8765890587058992,14002,Adventure|Indie|RPG,3,6.62,0,5,game,0,0,10-20
+1164000,六阶谜题 six-step mystery,章鱼罐头制作组,6.99,0.8651877133105802,586,Adventure|Casual|Indie,3,6.62,0,4,game,0,0,5-10
+1161490,MotoGP20,Milestone S.r.l.,19.99,0.9016890428757037,2309,Racing|Simulation|Sports,3,6.62,0,8,game,0,0,10-20
+985890,Streets of Rage 4,"Dotemu, Guard Crush, Lizardcube",24.99,0.92532021957914,17488,Action|Indie,2,6.6,0,20,game,0,0,20-40
+1141020,Adventure Escape Mysteries,Haiku Games Co,0.0,0.8690280065897859,1214,Adventure|Casual|Indie|Free To Play,4,6.59,0,4,game,0,0,free
+1106840,Hydroneer,Foulball Hangover,14.99,0.8562782557969958,27428,Adventure|Casual|Indie|Simulation|Strategy,5,6.58,0,12,game,0,0,10-20
+548430,Deep Rock Galactic,Ghost Ship Games,8.99,0.9730282296728479,307655,Action,1,6.57,0,19,game,0,0,5-10
+1163070,RaiOhGar: Asuka and the King of Steel,GapTax,14.99,0.8258258258258259,333,Indie|RPG,2,6.57,0,3,game,0,0,10-20
+1141530,"PlayClaw 7 - Game Overlays, Recording and Streaming",Eduard Kozadaev,0.0,0.8540925266903915,843,Audio Production|Software Training|Utilities|Video Production|Web Publishing|Early Access,6,6.56,0,0,game,1,0,free
+360430,Mafia III: Definitive Edition,"Hangar 13, Aspyr (Mac)",29.99,0.5783225988434958,42542,Action|Adventure,2,6.55,18,8,game,0,1,20-40
+1150950,Timelie,Urnique Studio,17.99,0.9547486033519553,1790,Adventure|Indie|Strategy,3,6.55,0,6,game,0,0,10-20
+1150730,Island SAGA,Kamichichi,19.99,0.8618421052631579,304,RPG,1,6.55,0,5,game,0,0,10-20
+1030830,Mafia II: Definitive Edition,"Hangar 13, D3T",29.99,0.7452353693851438,29698,Action|Adventure,2,6.55,17,5,game,0,1,20-40
+431240,Golf With Your Friends,"Blacklight Interactive, Team17",4.99,0.8808095367953562,51338,Casual|Indie|Sports,3,6.55,0,15,game,0,0,0-5
+1102190,Monster Train,Shiny Shoe,24.99,0.9594743154107536,20012,Strategy,1,6.55,0,11,game,0,0,20-40
+1153540,Concept Destruction,Thinice Games,4.99,0.7832167832167832,143,Action|Indie|Racing,3,6.54,0,9,game,0,0,0-5
+326460,ShellShock Live,kChamp Games,9.99,0.9316850565318077,29364,Action|Casual|Indie|Massively Multiplayer|Strategy,5,6.54,0,20,game,0,0,5-10
+1144800,Drop In - VR F2P,"Wild Ox Studios, Tim van Kan",0.0,0.8300536672629696,559,Action|Casual|Free To Play|Indie|Early Access,5,6.53,0,11,game,1,0,free
+1150460,Summer Paws,Manic Hyena,4.99,0.9635922330097088,412,Casual|Indie,2,6.53,0,6,game,0,0,0-5
+1146170,KingSim,Fuzzy Pixel Game Studio,3.99,0.8457446808510638,188,Adventure|Indie|RPG|Simulation|Strategy,5,6.53,0,4,game,0,0,0-5
+1155660,The Deed II,Pilgrim Adventures,0.79,0.8288288288288288,111,Adventure|Indie|RPG,3,6.52,0,4,game,0,0,0-5
+1222680,Need for Speed Heat,Ghost Games,69.99,0.8474875667151868,131904,Action|Adventure|Racing|Sports,4,6.51,0,12,game,0,0,40+
+1213210,Command & Conquer Remastered Collection,"Petroglyph, Lemon Sky Studios",19.99,0.9088534290120542,31773,Strategy,1,6.51,13,9,game,0,1,10-20
+1163340,Carrier Battles 4 Guadalcanal - Pacific War Naval Warfare,Cyril Jarnot,29.99,0.8827361563517915,307,Indie|Simulation|Strategy,3,6.51,0,6,game,0,0,20-40
+1172620,Sea of Thieves: 2026 Edition,Rare Ltd,39.99,0.8887898544913984,324242,Action|Adventure,2,6.51,0,13,game,0,0,20-40
+1170760,XIII - Classic,Ubisoft Paris Studio,12.99,0.8995892286627111,2191,Action,1,6.49,0,2,game,0,0,10-20
+638230,Journey,thatgamecompany,14.99,0.9411598062268053,35299,Adventure|Indie,2,6.49,0,16,game,0,0,10-20
+1227890,Summer Memories,Dojin Otome,19.99,0.9254889152002613,24493,Adventure|RPG,2,6.48,0,4,game,0,0,10-20
+753640,Outer Wilds,Mobius Digital,24.99,0.9550639774452396,92220,Action|Adventure,2,6.47,0,22,game,0,0,20-40
+1230140,ATRI -My Dear Moments-,"Frontwing, 枕",8.39,0.9840217341253396,21717,Adventure|Casual,2,6.47,0,3,game,0,0,5-10
+1222670,The Sims 4,Maxis,0.0,0.8634928096126445,204231,Adventure|Casual|Simulation|Free To Play,4,6.47,0,9,game,0,0,free
+969990,SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated,Purple Lamp,29.99,0.9416369129360066,14564,Action|Adventure|Casual,3,6.46,0,14,game,0,0,20-40
+1146230,DungeonTop,One Up Plus Entertainment,15.99,0.810989010989011,455,Indie|Strategy,2,6.46,0,5,game,0,0,10-20
+1166860,Rival Stars Horse Racing: Desktop Edition,PikPok,29.99,0.9203125,5120,Racing|Simulation|Sports|Strategy,4,6.45,0,10,game,0,0,20-40
+1066890,Automobilista 2,Reiza Studios,39.99,0.9159238737653578,12453,Action|Indie|Racing|Simulation|Sports,5,6.44,0,8,game,0,0,20-40
+788100,Neon Abyss,Veewo Games,4.99,0.8614418156948174,19739,Action|Adventure|Indie|RPG,4,6.4,0,12,game,0,0,0-5
+1146310,Beyond a Steel Sky,Revolution Software Ltd,34.99,0.8798775822494261,1307,Action|Adventure|Indie,3,6.39,0,7,game,0,0,20-40
+953490,CARRION,Phobia Game Studio,19.99,0.9441339147230108,34171,Action|Adventure|Indie,3,6.37,0,10,game,0,0,10-20
+962730,Skater XL - The Ultimate Skateboarding Game,Easy Day Studios Pty Ltd,39.99,0.8628580746860901,18397,Action|Adventure|Indie|Simulation|Sports,5,6.36,0,10,game,0,0,20-40
+1139980,Travellers Rest,Isolated Games,12.59,0.8784006595218466,16982,Adventure|Casual|Indie|RPG|Simulation|Early Access,6,6.36,0,15,game,1,0,10-20
+383120,Empyrion - Galactic Survival,Eleon Game Studios,5.99,0.7878477555896911,29295,Adventure|Indie|Simulation|Strategy,4,6.34,0,10,game,0,0,5-10
+1089980,The Henry Stickmin Collection,PuffballsUnited,14.99,0.9880609087072725,56872,Adventure|Casual|Indie,3,6.33,0,6,game,0,0,10-20
+1146600,For the People,Brezg Studio,5.09,0.7298772169167803,733,Indie|Simulation|Strategy,3,6.32,0,4,game,0,0,5-10
+412220,DDraceNetwork,DDNet Team,0.0,0.8789029095838982,47945,Action|Indie|Free To Play,3,6.31,0,8,game,0,0,free
+427520,Factorio,Wube Software LTD.,35.0,0.9755824464806673,194696,Casual|Indie|Simulation|Strategy,4,6.31,0,23,game,0,0,20-40
+1164750,Hospitality VR,David Flossdorf,2.99,0.6909090909090909,110,Action|Adventure|Casual|Indie,4,6.31,0,3,game,0,0,0-5
+1201240,BLEACH Brave Souls,KLab Inc.,0.0,0.8768980477223427,12908,Action|Casual|RPG|Free To Play,4,6.31,0,8,game,0,0,free
+1162280,Eternal Hope,Doublehit Games,11.99,0.8283378746594006,367,Adventure|Indie,2,6.3,0,5,game,0,0,10-20
+972660,Spiritfarer: Farewell Edition,Thunder Lotus,29.99,0.9490443201736082,47924,Adventure|Indie|Simulation,3,6.3,0,13,game,0,0,20-40
+1155880,The Bonfire 2: Uncharted Shores,Xigma Games,11.99,0.6850828729281768,362,Indie|Simulation|Strategy,3,6.29,0,6,game,0,0,10-20
+719040,Wasteland 3,inXile Entertainment,39.99,0.8479471719781797,17415,RPG|Strategy,2,6.28,0,10,game,0,0,20-40
+1162130,Windbound,5 Lives Studios,19.99,0.6021297192642788,1033,Adventure|Indie|RPG,3,6.28,0,3,game,0,0,10-20
+1142830,9-nine-:Episode 3,PALETTE,19.99,0.9176915799432356,1057,Action|Casual|Simulation,3,6.27,0,3,game,0,0,10-20
+1229490,ULTRAKILL,"Arsi ""Hakita"" Patala",29.99,0.9747971029497158,222157,Action|Indie|Early Access,3,6.26,0,8,game,1,0,20-40
+1160220,Paradise Killer,Kaizen Game Works,19.99,0.9350104821802935,3339,Adventure|Indie|RPG,3,6.26,0,10,game,0,0,10-20
+1161880,Vaporum: Lockdown,"Fatbot Games, s. r. o.",17.99,0.826530612244898,294,Action|Adventure|Indie|RPG,4,6.23,0,6,game,0,0,10-20
+573090,Stormworks: Build and Rescue,Geometa,24.99,0.9085102928175799,55427,Simulation,1,6.22,0,9,game,0,0,20-40
+739630,Phasmophobia,Kinetic Games,13.99,0.9456300820379653,689315,Action|Indie|Early Access,3,6.22,0,22,game,1,0,10-20
+1162750,Songs of Syx,Gamatron AB,24.99,0.9436287643339406,9331,Indie|Simulation|Strategy|Early Access,4,6.21,0,6,game,1,0,20-40
+1146970,My Vow to My Liege,YETU GAME,14.99,0.9175738724727839,3858,Casual|Indie,2,6.21,0,4,game,0,0,10-20
+837470,Untitled Goose Game,House House,19.99,0.959278750754896,23182,Action|Indie,2,6.2,0,15,game,0,0,10-20
+1030840,Mafia: Definitive Edition,Hangar 13,39.99,0.8686876498337329,90517,Action|Adventure,2,6.2,17,7,game,0,1,20-40
+1016920,Unrailed!,Indoor Astronaut,2.99,0.9352398789799741,13882,Action|Casual|Indie,3,6.2,0,24,game,0,0,0-5
+1172050,COCKHEAD,Yoba Games,6.99,0.6314935064935064,616,Action|Adventure|Casual|Indie|Simulation|Sports,6,6.19,0,5,game,0,0,5-10
+1163550,Captain Tsubasa: Rise of New Champions,TAMSOFT CORPORATION,39.99,0.7350261678619887,5159,Action|Casual|RPG|Sports,4,6.19,0,17,game,0,0,20-40
+418530,Spelunky 2,"Mossmouth, BlitWorks",19.99,0.9303740197064146,19892,Action|Indie,2,6.19,0,19,game,0,0,10-20
+1222730,STAR WARS: Squadrons,MOTIVE,39.99,0.6655307683163609,25237,Action|Simulation,2,6.18,13,16,game,0,1,20-40
+1154850,9th Dawn III,Valorware,15.99,0.8727634194831014,503,Action|Adventure|Indie|RPG,4,6.17,0,9,game,0,0,10-20
+1142390,Remothered: Broken Porcelain,Stormind Games,19.99,0.6266666666666667,675,Action,1,6.15,18,7,game,0,1,10-20
+881100,Noita,Nolla Games,19.99,0.9514534813123832,82354,Action|Adventure|Indie|RPG|Simulation,5,6.14,0,6,game,0,0,10-20
+933110,Age of Empires III: Definitive Edition,"World's Edge, Tantalus Media, Forgotten Empires",34.99,0.8507741093079649,37527,Strategy,1,6.14,0,10,game,0,0,20-40
+559650,Witch It,Barrel Roll Games,2.99,0.8982072944570368,14559,Action|Casual|Indie,3,6.12,0,12,game,0,0,0-5
+1172450,Carto,Sunhead Games,19.99,0.9670731707317073,7380,Adventure|Casual|Indie|RPG,4,6.11,0,7,game,0,0,10-20
+1139900,Ghostrunner,"One More Level, 3D Realms, Slipgate Ironworks™, All in! Games",29.99,0.9158157861288819,47206,Action,1,6.11,0,6,game,0,0,20-40
+1162960,Angry Video Game Nerd I & II Deluxe,FreakZone Games,9.99,0.9588313413014609,753,Action|Adventure,2,6.11,0,4,game,0,0,5-10
+1049410,Superliminal,Pillow Castle,7.99,0.9475761772853185,28880,Action|Adventure,2,6.09,0,16,game,0,0,5-10
+1154790,XIII,PlayMagic,19.99,0.3952654232424677,1394,Action,1,6.07,17,10,game,0,1,10-20
+955900,Amazing Cultivation Simulator,GSQ Games,24.99,0.8594100756982511,19155,,0,6.03,0,7,game,0,0,20-40
+895870,Project Wingman,Sector D2,24.99,0.9405218121686177,19049,Action|Indie|Simulation,3,6.02,0,5,game,0,0,20-40
+1140890,Morbid: The Seven Acolytes,Still Running,24.99,0.749238578680203,985,Action|Adventure|Indie|RPG,4,6.01,0,5,game,0,0,20-40
+1154840,Shadow Empire,VR Designs,39.99,0.8203389830508474,1475,RPG|Simulation|Strategy,3,6.01,0,8,game,0,0,20-40
+1148480,SPACERIFT: Arcanum System,Arcanum Team,12.9,0.7716346153846154,416,Action|Adventure|Indie|Massively Multiplayer|RPG|Simulation|Early Access,7,5.97,0,19,game,1,0,10-20
+1150690,OMORI,"OMOCAT, LLC",19.99,0.9713910793646864,80779,Adventure|Indie|RPG,3,5.95,0,6,game,0,0,10-20
+1167170,Guilty Parade,Nozori Games,8.99,0.9127272727272727,275,Adventure,1,5.92,0,5,game,0,0,5-10
+1147560,Skul: The Hero Slayer,SOUTHPAW GAMES,19.99,0.9338438338457923,51061,Action|Indie,2,5.88,0,7,game,0,0,10-20
+1173200,Metal Unit,JellySnow Studio,14.99,0.8221686746987952,2075,Action|Adventure|Indie|RPG,4,5.86,0,6,game,0,0,10-20
+1151930,Buissons,"Tambouille, Géraud Zucchini",8.99,0.9646017699115044,113,Action|Casual|Indie,3,5.84,0,6,game,0,0,5-10
+1216710,Cyber Manhunt,Aluba Van+,9.99,0.9229663105998357,14604,Indie|RPG|Simulation,3,5.84,0,6,game,0,0,5-10
+1152950,Blackberry,AndeoTEAM,9.99,0.6357615894039735,151,Action|Adventure|Casual|Indie,4,5.83,0,4,game,0,0,5-10
+1159680,Silent Sector,Rake in Grass,14.99,0.8288288288288288,111,Action|Indie|RPG|Simulation,4,5.8,0,5,game,0,0,10-20
+1157220,Nebuchadnezzar,Nepos Games,19.99,0.7932922655715263,1461,Indie|Simulation|Strategy,3,5.8,0,12,game,0,0,10-20
+1173010,Flowers Blooming at the End of Summer,MidnightWorks,0.99,0.9637606837606838,2925,Casual|Indie,2,5.78,0,5,game,0,0,0-5
+738520,Breathedge,RedRuins Softworks,2.49,0.8247814772803096,14987,Action|Adventure|Indie|Simulation,4,5.78,0,7,game,0,0,0-5
+1229380,Everhood,"Chris Nordgren, Jordi Roca",9.99,0.9556736044587651,11483,Action|Adventure|Indie|RPG,4,5.76,0,10,game,0,0,5-10
+1164100,A Random Maze 某个迷宫,幻想博物馆（Utopia Museum）,0.0,0.9540441176470589,544,Adventure|Free To Play|Indie|RPG,4,5.74,0,2,game,0,0,free
+1145340,Rogue State Revolution,"LRDGames, Inc.",12.99,0.7525562372188139,489,Indie|Simulation|Strategy,3,5.72,0,3,game,0,0,10-20
+1169740,Danger Scavenger,"Piotr Wolk, Star Drifters",4.99,0.7096774193548387,341,Action|Indie,2,5.7,0,13,game,0,0,0-5
+1157700,Pro Wrestling Sim,Pro Wrestling Sim,19.99,0.9702380952380952,672,Simulation|Sports|Strategy|Early Access,4,5.69,0,5,game,1,0,10-20
+1144020,GolfTopia,MinMax Games Ltd.,19.99,0.9581589958158996,478,Indie|Simulation|Strategy,3,5.69,0,4,game,0,0,10-20
+680420,OUTRIDERS,People Can Fly,19.99,0.6691831790256987,46228,Action|Adventure|RPG,3,5.68,17,17,game,0,1,10-20
+1140620,CosmicBreak Universal,"CyberStep, Inc.",0.0,0.5815554026152787,1453,Action|Massively Multiplayer|RPG|Free To Play,4,5.67,0,13,game,0,0,free
+1082430,Before Your Eyes,"GoodbyeWorld Games, Nice Dream",9.99,0.9794697109187995,21724,Adventure|Indie,2,5.66,0,4,game,0,0,5-10
+1141120,Scarlet Hood and the Wicked Wood,Devespresso Games,1.49,0.8366336633663366,202,Adventure|Indie,2,5.66,0,5,game,0,0,0-5
+374280,Hired Ops,Absolut Soft LLC,0.0,0.6760606808090774,16216,Action|Free To Play|Massively Multiplayer,3,5.65,0,8,game,0,0,free
+1158720,Causality,WAFFLE GAMES,6.99,0.926829268292683,246,Adventure|Indie,2,5.64,0,8,game,0,0,5-10
+1113560,NieR Replicant ver.1.22474487139...,"Square Enix, Toylogic Inc.",59.99,0.8808413351623228,21870,Action|Adventure|RPG,3,5.62,17,11,game,0,1,40+
+1167300,Battle Axe,Bitmap Bureau,29.99,0.6166666666666667,120,Action|Adventure,2,5.61,0,10,game,0,0,20-40
+1167140,Siege Survival: Gloria Victis,Black Eye Games,24.99,0.7991360691144709,1389,Adventure|Indie|RPG|Simulation|Strategy,5,5.56,0,7,game,0,0,20-40
+1096530,Solasta: Crown of the Magister,Tactical Adventures,29.99,0.8695608881808224,20086,Adventure|RPG|Strategy,3,5.53,0,19,game,0,0,20-40
+1144770,SLUDGE LIFE,"Terri Vellmann, Doseone",14.99,0.9516957862281603,1946,Adventure|Indie,2,5.51,17,5,game,0,1,10-20
+1146300,Land of War - The Beginning,MS GAMES,19.99,0.5408022130013831,723,Action|Adventure,2,5.49,0,4,game,0,0,10-20
+400750,Call to Arms - Gates of Hell: Ostfront,"Barbedwire Studios, Digitalmindsoft",34.99,0.8571553815131944,34219,Action|Simulation|Strategy,3,5.49,0,21,game,0,0,20-40
+763890,Wildermyth,Worldwalker Games LLC,24.99,0.9481634890662118,16417,Indie|RPG|Strategy,3,5.48,0,12,game,0,0,20-40
+1170060,Boomerang X,DANG!,19.99,0.9515738498789347,1239,Action|Indie,2,5.42,0,8,game,0,0,10-20
+894020,Death's Door,Acid Nerve,19.99,0.9280750190403656,21008,Action|Adventure|Indie|RPG,4,5.38,0,7,game,0,0,10-20
+1168610,Natural Instincts: European Forest,DreamStorm Studios,1.99,0.43333333333333335,270,Casual|Indie|Simulation|Strategy|Early Access,5,5.38,0,4,game,1,0,0-5
+858820,Tribes of Midgard,Norsfell,4.99,0.76432321387811,17524,Action|Adventure|Indie|RPG,4,5.36,0,11,game,0,0,0-5
+979690,The Ascent,Neon Giant,29.99,0.7444472425081843,19855,Action|Adventure|Indie|RPG,4,5.36,18,19,game,0,1,20-40
+1016800,Chernobylite Complete Edition,The Farm 51,29.99,0.8176738245389957,12527,Action|Adventure|Indie|RPG|Simulation,5,5.36,17,7,game,0,1,20-40
+337320,Paint the Town Red,South East Games,19.99,0.961706746260557,29483,Action|Indie,2,5.36,0,18,game,0,0,10-20
+686810,Hell Let Loose,Expression Games,12.49,0.8386961847569537,100413,Action|Indie|Massively Multiplayer|Simulation|Strategy,5,5.36,0,6,game,0,0,10-20
+874260,The Forgotten City,Modern Storyteller,4.99,0.9591012813761629,11394,Adventure|Indie|RPG,3,5.36,0,5,game,0,0,0-5
+597170,Clone Drone in the Danger Zone,Doborog Games,19.99,0.9627976990484383,37202,Action|Indie,2,5.36,0,15,game,0,0,10-20
+1203220,NARAKA: BLADEPOINT,24 Entertainment,0.0,0.7332770619784089,304477,Action|Adventure|Massively Multiplayer|Free To Play,4,5.32,0,8,game,0,0,free
+1549970,Aliens: Fireteam Elite,Cold Iron Studios,29.99,0.8077081710279089,21821,Action|RPG,2,5.29,17,10,game,0,1,20-40
+843380,Super Animal Royale,Pixile,0.0,0.9288329671792823,45063,Action|Adventure|Casual|Indie|Massively Multiplayer|Free To Play,6,5.28,0,14,game,0,0,free
+1163870,Mecha Knights: Nightmare,Damian Kubiak,15.99,0.9159402241594022,1606,Action|Indie,2,5.27,0,2,game,0,0,10-20
+936790,Life is Strange: True Colors,Deck Nine,59.99,0.8868575094218587,12471,Action|Adventure,2,5.24,17,15,game,0,1,40+
+1158220,Kraken Academy!!,Happy Broccoli Games,9.99,0.9171122994652406,748,Adventure|Casual|Indie|RPG,4,5.24,0,11,game,0,0,5-10
+1161170,The Rewinder,MistyMountainStudio,14.99,0.9574901732421022,6869,Adventure|Casual|Indie,3,5.24,13,5,game,0,1,10-20
+1158370,Aragami 2,Lince Works,34.99,0.768547694070467,3491,Action|Indie,2,5.22,0,15,game,0,0,20-40
+977880,Eastward,Pixpil,24.99,0.8372221455198122,14486,Action|Adventure|Indie|RPG,4,5.22,0,10,game,0,0,20-40
+1672970,Minecraft Dungeons,"Mojang Studios, ‪Double Eleven",19.99,0.9012624934245134,19010,Action|Adventure|RPG,3,5.21,0,11,game,0,0,10-20
+699130,World War Z,Saber Interactive Inc,29.99,0.8275968513659515,25916,Action,1,5.21,0,11,game,0,0,20-40
+1129580,Medieval Dynasty,Render Cube,17.49,0.9013712359345816,43902,Action|Adventure|Indie|RPG|Simulation,5,5.2,0,16,game,0,0,10-20
+1142080,Pawnbarian,j4nw,9.99,0.9118942731277533,454,Indie|Strategy,2,5.2,0,9,game,0,0,5-10
+1147890,Bonfire Peaks,"Corey Martin, Alan Hazelden, Mari Zand, Zach Soares",5.99,0.9315068493150684,292,Indie,1,5.19,0,6,game,0,0,5-10
+488860,MADNESS: Project Nexus,"GIBBING TREE, LLC",24.99,0.972211907414284,16158,Action|Indie,2,5.19,0,10,game,0,0,20-40
+1172650,INDUSTRIA,Bleakmill,1.99,0.7328050713153724,3155,Action|Adventure|Indie,3,5.19,0,6,game,0,0,0-5
+1584090,Touhou Mystia's Izakaya,"二色幽紫蝶, Re零同人社",5.99,0.985167655489634,30002,Casual|Indie|RPG|Simulation,4,5.18,0,6,game,0,0,5-10
+469600,Legion TD 2 - Multiplayer Tower Defense,AutoAttack Games,24.99,0.8664944013781223,12771,Casual|Indie|Strategy,3,5.18,0,9,game,0,0,20-40
+1677740,Stumble Guys,Scopely,0.0,0.8512381399785043,140493,Action|Casual|Indie|Massively Multiplayer|Racing|Free To Play,6,5.17,0,7,game,0,0,free
+1152340,Book of Travels,Might and Delight,4.99,0.7286245353159851,1614,Action|Adventure|Casual|Indie|RPG,5,5.16,0,2,game,0,0,0-5
+780310,The Riftbreaker,EXOR Studios,29.99,0.9070450097847358,22484,Action|Adventure|Indie|RPG|Simulation|Strategy,6,5.15,0,24,game,0,0,20-40
+924970,Back 4 Blood,Turtle Rock Studios,5.99,0.6914849559752958,55537,Action,1,5.15,17,9,game,0,1,5-10
+1721470,Poppy Playtime,Mob Entertainment,0.0,0.8816771338656259,145534,Action|Adventure|Indie,3,5.15,0,2,game,0,0,free
+1543030,Sword and Fairy 7,软星科技(SoftStarlight),29.99,0.7231537181620377,15626,Action|Adventure|RPG,3,5.13,0,6,game,0,0,20-40
+780290,Gloomhaven,"Flaming Fowl Studios, Saber Interactive",34.99,0.8230075625363583,13752,Adventure|RPG|Strategy,3,5.13,0,10,game,0,0,20-40
+1151250,Horror Story: Hallowseed,Jeff Winner,19.99,0.6335877862595419,262,,0,5.11,0,3,game,0,0,10-20
+1088850,Marvel's Guardians of the Galaxy,Eidos-Montréal,59.99,0.9360764963340861,35871,Action|Adventure,2,5.11,0,17,game,0,0,40+
+1782210,Crab Game,Dani,0.0,0.9132553606237817,150822,Action|Casual|Free To Play|Indie|Racing,5,5.11,0,6,game,0,0,free
+1135690,Unpacking,Witch Beam,19.99,0.9339019189765458,35644,Casual|Indie|Simulation,3,5.1,0,19,game,0,0,10-20
+977400,Cell to Singularity - Evolution Never Ends,Computer Lunch,0.0,0.8935226569483601,29086,Casual|Simulation|Free To Play,3,5.09,0,6,game,0,0,free
+1551360,Forza Horizon 5,Playground Games,59.99,0.894576514607506,264590,Action|Adventure|Racing|Simulation|Sports,5,5.08,0,13,game,0,0,40+
+766570,Russian Fishing 4,FishSoft LLC,0.0,0.6172430278884462,94125,Adventure|Casual|Massively Multiplayer|RPG|Simulation|Sports|Free To Play,7,5.07,0,9,game,0,0,free
+939400,LoveChoice,Akaba Studio,1.99,0.9229736737744425,32781,Adventure|Indie|RPG|Simulation,4,5.06,0,5,game,0,0,0-5
+1158420,SimCasino,LVGameDev LLC,24.99,0.7402597402597403,693,Casual|Indie|Simulation|Strategy,4,5.06,0,6,game,0,0,20-40
+1217060,Gunfire Reborn,Gunfire Reborn Studio,19.99,0.9309382629926752,88877,Action|Adventure|Indie|RPG,4,5.05,0,15,game,0,0,10-20
+1146720,AION - Translator application,ONBI,5.99,0.4249512670565302,513,Utilities,1,5.02,0,0,game,0,0,5-10
+918570,Century: Age of Ashes,Playwing LTD,0.0,0.7428245890076501,18431,Action|Indie|Racing|Free To Play,4,5.01,0,10,game,0,0,free
+1149460,ICARUS,RocketWerkz,37.49,0.7567035456050178,57395,Action|Adventure|Simulation,3,5.01,0,8,game,0,0,20-40
+1153640,Chorus,Deep Silver Fishlabs,24.99,0.8154040404040404,3960,Action|Adventure,2,5.01,0,3,game,0,0,20-40
+1206560,WorldBox - God Simulator,Maxim Karpenko,19.99,0.9547964507406984,52518,Indie|Simulation|Early Access,3,5.01,0,5,game,1,0,10-20
+1158890,White Shadows,Monokel,19.99,0.8143222506393862,1955,Action|Adventure|Casual|Indie,4,5.0,0,5,game,0,0,10-20
+1159860,Dash Dash World,MOTIONX STUDIO,24.99,0.7482993197278912,147,Action|Casual|Racing|Simulation|Sports,5,5.0,0,10,game,0,0,20-40
+493520,GTFO,10 Chambers,9.99,0.8663359958773512,46572,Action,1,4.99,0,7,game,0,0,5-10
+1094520,Sands of Salzaar,汉家松鼠Han-Squirrel Studio,14.99,0.8152229506672246,21507,Adventure|Indie|RPG|Strategy,4,4.98,0,5,game,0,0,10-20
+1604000,Milk outside a bag of milk outside a bag of milk,Nikita Kryukov,8.99,0.965882129638417,21074,Casual|Indie,2,4.97,0,4,game,0,0,5-10
+1659040,HITMAN World of Assassination,IO Interactive A/S,2.99,0.8792939008422108,61861,Action|Adventure,2,4.88,17,17,game,0,1,0-5
+1574580,Strange Horticulture,Bad Viking,15.99,0.9439524124256444,15130,Adventure|Indie|Simulation,3,4.88,0,6,game,0,0,10-20
+1832640,Mirror 2: Project X,KAGAMI Ⅱ WORKs,1.99,0.24535623925159594,111063,Adventure|Indie|RPG|Early Access,4,4.88,0,5,game,1,0,0-5
+1170950,Mortal Online 2,Star Vault AB,39.99,0.5897642735502375,11157,Action|Indie|Massively Multiplayer|RPG,4,4.87,0,6,game,0,0,20-40
+1147550,Not For Broadcast,NotGames,24.99,0.9411934275007207,10407,Adventure|Indie|Simulation,3,4.87,0,7,game,0,0,20-40
+992300,嗜血印 Bloody Spell,艺龙游戏,24.99,0.8938114718426321,34467,Action|Adventure|Indie|RPG,4,4.86,0,8,game,0,0,20-40
+1164250,Model Builder: Complete Edition,Moonlit S.A.,19.99,0.7431796801505174,1063,Casual|Simulation,2,4.83,0,3,game,0,0,10-20
+1599340,Lost Ark,Smilegate RPG,0.0,0.7032493319751392,203211,Action|Adventure|Massively Multiplayer|RPG|Free To Play,5,4.82,17,17,game,0,1,free
+1172800,Perfect Tides,Three Bees,11.24,0.9673590504451038,337,Adventure,1,4.79,0,4,game,0,0,10-20
+872670,SCP: 5K,Affray Interactive,19.99,0.8034557235421166,12501,Action|Indie|Massively Multiplayer|Strategy|Early Access,5,4.79,0,13,game,1,0,10-20
+1148560,Buccaneers!,Skyward Digital,17.99,0.8235294117647058,391,Action|Indie|RPG,3,4.75,0,16,game,0,0,10-20
+1155580,Drone Wars,Ralien Studios,0.0,0.811965811965812,117,Action|Free To Play|Indie,3,4.74,0,9,game,0,0,free
+553420,TUNIC,TUNIC Team,29.99,0.9107956536978619,17118,Action|Adventure|RPG,3,4.73,0,5,game,0,0,20-40
+1167680,Orbital Bullet – The 360° Rogue-lite,SmokeStab,16.99,0.8244766505636071,621,Action|Indie,2,4.71,0,5,game,0,0,10-20
+1164690,Wigmund,The Scholastics,14.99,0.805115712545676,821,RPG,1,4.7,0,10,game,0,0,10-20
+1850570,DEATH STRANDING DIRECTOR'S CUT,KOJIMA PRODUCTIONS,39.99,0.9184108379633154,52556,Action|Adventure,2,4.69,0,18,game,0,0,20-40
+920210,LEGO Star Wars: The Skywalker Saga,TT Games,4.99,0.902408734573491,38651,Action|Adventure,2,4.67,0,13,game,0,0,0-5
+1172190,Chinatown Detective Agency,General Interactive Co.,24.99,0.7107438016528925,121,Adventure,1,4.67,0,3,game,0,0,20-40
+1167630,Teardown,Tuxedo Labs,29.99,0.9597536820525469,129751,Action|Indie|Simulation|Strategy,4,4.63,0,13,game,0,0,20-40
+1703340,The Stanley Parable: Ultra Deluxe,Crows Crows Crows,24.99,0.9410339955595283,34681,Adventure|Casual|Indie,3,4.61,0,4,game,0,0,20-40
+794260,Outward Definitive Edition,Nine Dots Studio,39.99,0.7267137780971773,25047,RPG,1,4.56,0,14,game,0,0,20-40
+1922560,Plants vs. Zombies Garden Warfare 2: Deluxe Edition,PopCap,29.99,0.9012080767332575,46603,Action|Casual|Strategy,3,4.56,0,8,game,0,0,20-40
+1151050,Golf Gang,Lazy Monday Games,9.99,0.8487928843710292,787,Action|Casual|Racing|Sports,4,4.55,0,13,game,0,0,5-10
+1161580,Hardspace: Shipbreaker,Blackbird Interactive,10.49,0.8950079037274998,19611,Simulation,1,4.54,0,7,game,0,0,10-20
+1168870,Mists of Noyah,Pyxeralia,19.99,0.6380789022298456,583,Action|Indie|RPG,3,4.54,0,7,game,0,0,10-20
+1145290,Out There: Oceans of Time,"Mi-Clos Studio, Goblinz",12.99,0.5305164319248826,213,Adventure|Indie|RPG|Strategy,4,4.53,0,4,game,0,0,10-20
+1153210,Bartender Hustle,Departure Interactive,7.49,0.8384279475982532,229,Adventure|Casual|Indie|RPG|Simulation,5,4.53,0,10,game,0,0,5-10
+1577120,The Quarry,Supermassive Games,6.99,0.8313104661389622,17055,Adventure,1,4.5,17,8,game,0,1,5-10
+1533420,Neon White,Angel Matrix,24.99,0.9799840328467153,17536,Action|Adventure|Indie,3,4.48,0,6,game,0,0,20-40
+1987080,Inside the Backrooms,MrFatcat,6.99,0.7999692339247256,39004,Adventure|Indie|Early Access,3,4.47,0,8,game,1,0,5-10
+648800,Raft,Redbeet Interactive,19.99,0.9306903082269443,326318,Adventure|Indie|Simulation,3,4.47,0,7,game,0,0,10-20
+1999360,Placid Plastic Duck Simulator,turbolento games,0.99,0.9758902897589029,18084,Casual|Simulation,2,4.42,0,11,game,0,0,0-5
+1157960,Blackout Rugby Manager,Blackout Games,0.0,0.6538461538461539,130,Massively Multiplayer|Simulation|Sports|Strategy|Free To Play,5,4.4,0,4,game,0,0,free
+611790,House Party,"Eek! Games, LLC",11.24,0.8564808213318124,14026,Adventure|Casual|Indie|RPG|Simulation,5,4.4,17,7,game,0,1,10-20
+2021910,FPS Chess,"Meta Fork, Evergreen Games",0.0,0.8422193228809624,45221,Action|Casual|Strategy|Free To Play,4,4.39,0,9,game,0,0,free
+1599600,PlateUp!,It's happening,19.99,0.9446549252508704,19532,Action|Casual|Indie|Strategy,4,4.34,0,13,game,0,0,10-20
+313120,Stranded Deep,Beam Team Games,19.99,0.7481479798209335,44006,Adventure|Indie,2,4.33,0,15,game,0,0,10-20
+1141320,Idle Campaign,Mad Labyrinth Studios,0.0,0.5454545454545454,143,Adventure|Casual|Indie|RPG|Simulation|Strategy|Free To Play,7,4.31,0,6,game,0,0,free
+980610,Quaver,Swan,0.0,0.9160516605166051,17344,Casual|Indie|Free To Play,3,4.3,0,11,game,0,0,free
+1148760,I Was a Teenage Exocolonist,Northway Games,24.99,0.9607370037288879,4559,Indie|RPG|Simulation,3,4.28,0,10,game,0,0,20-40
+745920,Temtem,Crema,44.99,0.8197391971362823,31288,Adventure|Indie|Massively Multiplayer|RPG,4,4.25,0,25,game,0,0,40+
+1150760,Gloomwood,"Dillon Rogers, David Szymanski, Nate Berens, Thomas Porta",19.99,0.9504304722149752,7666,Action|Indie|Early Access,3,4.25,0,8,game,1,0,10-20
+1156380,One Dreamer,F2House,15.99,0.9002433090024331,411,Adventure|Casual|Indie,3,4.24,0,6,game,0,0,10-20
+1141580,Taiji,Matthew VanDevander,24.99,0.9299913569576491,1157,Adventure|Indie,2,4.24,0,9,game,0,0,20-40
+1155970,Roadwarden,Moral Anxiety Studio,10.99,0.9441768826619965,4568,Adventure|Indie|RPG,3,4.24,0,3,game,0,0,10-20
+1061910,Metal: Hellsinger,The Outsiders,8.99,0.9617269047788113,14083,Action|Adventure,2,4.23,0,5,game,0,0,5-10
+1059990,Trombone Champ,Holy Wow Studios LLC,14.99,0.9802789802789803,10395,Casual|Indie,2,4.23,0,9,game,0,0,10-20
+1170080,Foretales,Alkemi,2.99,0.8685857321652065,799,Adventure,1,4.23,0,4,game,0,0,0-5
+1145130,卖萌恶霸喵霸霸 Cute Bully Nyanbaba,冷笑黑妖,0.99,0.9757575757575757,165,Casual|Indie,2,4.22,0,4,game,0,0,0-5
+861650,Session: Skate Sim,crea-ture Studios Inc.,39.99,0.8367422284575057,13543,Indie|Simulation|Sports|Strategy,4,4.21,13,10,game,0,1,20-40
+1954200,Kena: Bridge of Spirits,Ember Lab,39.99,0.9188565340909091,16896,Action|Adventure|Indie,3,4.2,0,5,game,0,0,20-40
+1637320,Dome Keeper,Bippinbits,4.49,0.9252565477102159,19587,Action|Adventure|Indie|Simulation,4,4.19,0,22,game,0,0,0-5
+505460,Foxhole,Siege Camp,29.99,0.7965715956069653,47894,Action|Indie|Massively Multiplayer|RPG|Strategy,5,4.19,0,5,game,0,0,20-40
+1155870,WW2: Bunker Simulator,"BEPLAYER, Art Games Studio S.A.",11.99,0.7433155080213903,374,Action|Simulation,2,4.16,0,3,game,0,0,10-20
+698670,Scorn,Ebb Software,3.99,0.7724133394724726,15203,Action|Adventure|Indie,3,4.15,0,6,game,0,0,0-5
+1718570,ASTLIBRA Revision,KEIZO,24.99,0.950021026752499,30913,Action|Adventure|RPG,3,4.15,0,10,game,0,0,20-40
+2141730,Backrooms: Escape Together,Triiodide Studios,9.99,0.8899318561306918,44318,Action|Adventure|Casual|Indie|Early Access,5,4.14,0,19,game,1,0,5-10
+1794680,Vampire Survivors,poncle,4.99,0.9836017926088272,254601,Action|Casual|Indie|RPG,4,4.13,0,10,game,0,0,0-5
+799600,Cosmoteer: Starship Architect & Commander,Walternate Realities,12.99,0.940325349464563,12233,Simulation|Strategy|Early Access,3,4.12,0,17,game,1,0,10-20
+1171320,Frog Detective 3: Corruption at Cowboy County,"Grace Bruxner, Thomas Bowker",4.99,0.9867724867724867,1890,Adventure|Casual|Indie,3,4.11,0,9,game,0,0,0-5
+1629520,A Little to the Left,Max Inferno,14.99,0.9175069788640119,17553,Casual|Indie,2,4.08,0,18,game,0,0,10-20
+1189630,Path Of Wuxia,香港商河洛互動娛樂股份有限公司,34.99,0.7874889556458738,28295,Indie|RPG,2,4.06,0,5,game,0,0,20-40
+1846380,Need for Speed Unbound,Criterion Games,69.99,0.6136502013159187,50915,Action|Racing,2,4.02,0,13,game,0,0,40+
+1544020,The Callisto Protocol,Striking Distance Studios,59.99,0.6629667288030278,35406,Action|Adventure,2,4.02,17,5,game,0,1,40+
+975370,Dwarf Fortress,Bay 12 Games,29.99,0.9480192197842815,29761,Indie|Simulation|Strategy,3,4.0,0,3,game,0,0,20-40
+1766740,Choo-Choo Charles,Two Star Games,19.99,0.9102894468748127,16687,Action|Adventure|Indie,3,3.99,0,4,game,0,0,10-20
+1583230,High On Life,"Squanch Games, Inc.",39.99,0.8982572057837787,20886,Action|Adventure,2,3.98,18,7,game,0,1,20-40
+1210320,Potion Craft: Alchemist Simulator,niceplay games,19.99,0.9289270341751802,38566,Indie|Simulation,2,3.98,0,18,game,0,0,10-20
+1533390,Gorilla Tag,Another Axiom Inc.,19.99,0.9353777941991502,54130,Action|Casual,2,3.93,0,7,game,0,0,10-20
+1189490,觅长生,Chalcedony Network,14.99,0.9316592847468794,27319,Indie|RPG|Strategy,3,3.9,0,6,game,0,0,10-20
+2231380,Tom Clancy's Ghost Recon Breakpoint,Ubisoft Paris,59.99,0.7252763895199152,46221,Action|Adventure,2,3.87,17,12,game,0,1,40+
+2231450,Pizza Tower,Tour De Pizza,19.99,0.9836632482709278,67088,Action|Indie,2,3.86,0,10,game,0,0,10-20
+1693980,Dead Space,Motive,59.99,0.9071891438591141,65585,Action|Adventure,2,3.86,17,17,game,0,1,40+
+1148490,Second Front,Hexdraw,24.49,0.7968,625,Indie|Simulation|Strategy,3,3.85,0,5,game,0,0,20-40
+2212330,Your Only Move Is HUSTLE,Ivy Sly,4.99,0.9675689160533866,40085,Action|Indie|Simulation|Strategy,4,3.84,0,6,game,0,0,0-5
+990080,Hogwarts Legacy,Avalanche Software,5.99,0.8979954805642879,280566,Action|Adventure|RPG,3,3.82,0,18,game,0,0,5-10
+736590,Operation: Harsh Doorstop,Drakeling Labs,0.0,0.7774933636708381,21096,Action|Casual|Indie|Simulation|Strategy|Free To Play|Early Access,7,3.81,0,9,game,1,0,free
+2181930,DR LIVESEY ROM AND DEATH EDITION,Agafonoff,2.99,0.9445375468837284,12531,Action|Adventure|Indie|RPG|Simulation,5,3.81,0,16,game,0,0,0-5
+668580,Atomic Heart,Mundfish,59.99,0.8218991557911054,47737,Action|Adventure|RPG,3,3.79,17,14,game,0,1,40+
+1148730,Errant Kingdom,Lunaris Games,13.99,0.6363636363636364,110,Adventure|Indie,2,3.77,17,3,game,0,1,10-20
+1151130,Dark Chess,Tall Troll Games,12.99,0.7515923566878981,157,Indie|Strategy,2,3.77,0,9,game,0,0,10-20
+756800,Contraband Police,Crazy Rocks,29.99,0.9502882413330175,25326,Action|Adventure|Simulation,3,3.75,0,10,game,0,0,20-40
+1985810,Call of Duty: Black Ops Cold War,"Treyarch, Raven Software, High Moon Studios, Beenox, Activision Shanghai, Sledgehammer Games",59.99,0.7934974413269807,22668,Action,1,3.75,18,10,game,0,1,40+
+2000950,Call of Duty: Modern Warfare,"Infinity Ward, Beenox, High Moon Studios, Raven Software",59.99,0.7912238832853026,44416,Action,1,3.75,18,10,game,0,1,40+
+1105670,The Last Spell,Ishtar Games,19.79,0.9142814660620028,13451,Action|Indie|RPG|Strategy,4,3.75,0,10,game,0,0,10-20
+1173220,Bleak Faith: Forsaken,Archangel Studios,29.99,0.7550173010380623,2890,Action|Adventure|Indie|RPG,4,3.75,0,7,game,0,0,20-40
+602960,Barotrauma,"FakeFish, Undertow Games",17.49,0.940591423111863,63846,Action|Indie|Simulation|Strategy,4,3.74,0,13,game,0,0,10-20
+1161640,Kowloon's Curse: Lost Report,Studio [notes.],0.0,0.9469964664310954,283,Adventure|Indie|RPG,3,3.71,0,4,game,0,0,free
+2138710,Sifu,Sloclap,39.99,0.9196495071193866,22825,Action|Indie,2,3.7,17,9,game,0,1,20-40
+2291760,Papa's Freezeria Deluxe,Flipline Studios,5.99,0.9927211646136618,12502,Action|Casual|Indie|Simulation|Strategy,5,3.69,0,4,game,0,0,5-10
+774801,Crab Champions,Noisestorm,9.99,0.9788019794667258,27078,Action|Adventure|Casual|Indie|Early Access,5,3.69,0,10,game,1,0,5-10
+1562430,DREDGE,Black Salt Games,9.99,0.9585911179173048,48975,Adventure|RPG,2,3.69,0,12,game,0,0,5-10
+1128920,EVERSPACE 2,ROCKFISH Games,49.99,0.8573298429319371,12224,Action|Adventure|RPG|Simulation,4,3.67,0,6,game,0,0,40+
+1669980,Volcano Princess,养蛋人 Egg Hatcher,10.99,0.9778192189556824,45580,Casual|Indie|RPG|Simulation|Strategy,5,3.63,0,5,game,0,0,10-20
+1155330,Showgunners,Artificer,29.99,0.9306634787806336,1673,,0,3.6,0,5,game,0,0,20-40
+1142810,Toasterball,Les Crafteurs,9.99,0.9629629629629629,324,Indie|Sports,2,3.6,0,12,game,0,0,5-10
+1669000,Age of Wonders 4,Triumph Studios,49.99,0.8179381913559128,17538,RPG|Strategy,2,3.6,13,23,game,0,1,40+
+2369390,Far Cry 6,"Ubisoft Toronto, Ubisoft Montreal, Ubisoft Kyiv, Ubisoft Shanghai, Ubisoft Berlin",59.99,0.7074664051525352,37729,Action|Adventure,2,3.58,17,13,game,0,1,40+
+605740,"Flashing Lights - Police, Firefighting, Emergency Services (EMS) Simulator",Nils Jakrins,24.99,0.8033811098860713,16326,Action|Indie|Massively Multiplayer|RPG|Simulation,5,3.56,0,6,game,0,0,20-40
+1966900,20 Minutes Till Dawn,flanne,4.99,0.9000571102227298,28016,Action|Adventure|Casual|Indie|Strategy,5,3.5,0,5,game,0,0,0-5
+2290180,Riders Republic,"Ubisoft Annecy, Ubisoft Belgrade, Ubisoft Kyiv, Ubisoft Pune, Ubisoft Odesa",39.99,0.822324414715719,33488,Massively Multiplayer|Sports,2,3.5,0,16,game,0,0,20-40
+671860,BattleBit Remastered,"SgtOkiDoki, Vilaskis, TheLiquidHorse",14.99,0.8183277476743822,127708,Action|Massively Multiplayer|Early Access,3,3.48,0,5,game,1,0,10-20
+1150440,Aliens: Dark Descent,Tindalos Interactive,39.99,0.8787937119024704,15585,Action|Strategy,2,3.47,0,15,game,0,0,20-40
+1548850,Six Days in Fallujah,Highwire Games,39.99,0.7939366309550946,13161,Action|Early Access,2,3.46,0,9,game,1,0,20-40
+1164940,Trepang2,Trepang Studios,5.99,0.9327710697166434,16481,Action|Indie,2,3.46,0,7,game,0,0,5-10
+633230,NARUTO TO BORUTO: SHINOBI STRIKER,Soleil Ltd.,19.99,0.8409757241702827,42635,Action,1,3.44,0,9,game,0,0,10-20
+1868140,DAVE THE DIVER,MINTROCKET,19.99,0.9660283324799454,146475,Adventure|Casual|RPG|Simulation,4,3.44,0,10,game,0,0,10-20
+1084160,Jagged Alliance 3,Haemimont Games,44.99,0.8873104409970368,11474,Action|Strategy,2,3.4,0,13,game,0,0,40+
+552100,Brick Rigs,Fluppisoft GmbH,11.99,0.9496964282458475,54847,Simulation,1,3.4,0,9,game,0,0,10-20
+1049590,Eternal Return,Nimble Neuron,0.0,0.7700598627962189,68657,,0,3.39,0,10,game,0,0,free
+2027330,GoreBox,F2Games,8.99,0.8583927797264809,25373,Action|Casual|Indie|Simulation,4,3.38,0,2,game,0,0,5-10
+1880330,Sanfu,Shiying Studio,10.99,0.8299378453038674,17376,Adventure|Indie|RPG,3,3.36,0,5,game,0,0,10-20
+2365810,Pseudoregalia,rittzler,5.99,0.9695819676844345,17391,Action|Adventure|Indie,3,3.36,0,3,game,0,0,5-10
+1147330,Lifeless Moon,Serenity Forge,12.99,0.7862595419847328,262,Action|Adventure|Indie,3,3.33,0,4,game,0,0,10-20
+2420510,HoloCure - Save the Fans!,KayAnimate,0.0,0.9898108424336973,41024,Action|Adventure|Casual|Indie,4,3.31,0,6,game,0,0,free
+1143810,Black Skylands,Hungry Couch Games,19.99,0.8294707713593912,2891,Action|Adventure|Indie|RPG,4,3.31,0,6,game,0,0,10-20
+571740,Golf It!,Perfuse Entertainment,8.99,0.9063607085346216,24840,Casual|Indie|Simulation|Sports,4,3.3,0,20,game,0,0,5-10
+2080690,Sunkenland,Vector3 Studio,19.99,0.8017208229186695,20804,Action|Indie|Early Access,3,3.29,0,5,game,1,0,10-20
+729040,Borderlands Game of the Year Enhanced,"Gearbox Software, Blind Squirrel Games",29.99,0.8117098778658667,18668,Action|RPG,2,3.27,17,8,game,0,1,20-40
+1931770,Chants of Sennaar,Rundisc,9.99,0.9827500311371279,32116,Adventure|Indie,2,3.26,0,15,game,0,0,5-10
+1165530,Offroad Truck Simulator: Heavy Duty Challenge,Nano Games,29.99,0.504424778761062,113,Adventure|Indie|Racing|Simulation|Sports,5,3.23,0,11,game,0,0,20-40
+1876890,Wandering Sword,The Swordman Studio,24.99,0.947339507141736,38226,Adventure|Indie|RPG|Strategy,4,3.23,0,5,game,0,0,20-40
+1089090,ONE PIECE: PIRATE WARRIORS 4,Koei Tecmo,39.99,0.9181396945254848,17481,Action,1,3.23,0,12,game,0,0,20-40
+2532550,LIZARDS MUST DIE,Smola Game Studio,0.99,0.9626673532440783,23304,Action|Adventure|Indie|Massively Multiplayer,4,3.2,0,12,game,0,0,0-5
+1929610,Demonologist,Clock Wizard Games,19.99,0.8501837759486462,19317,Action|Adventure|Indie,3,3.2,0,7,game,0,0,10-20
+1159290,The Bloodline,Shieldbearer Studios,19.99,0.8249088066701407,3838,Action|Indie|RPG|Early Access,4,3.17,0,6,game,1,0,10-20
+1154090,Kingdom Shell,Cup of Pixels,17.99,0.8757396449704142,169,Adventure|Indie,2,3.17,0,5,game,0,0,10-20
+1154120,Ilysia,"Team 21 Studio, Inc.",0.0,0.6233333333333333,300,Action|Adventure|Massively Multiplayer|RPG|Free To Play|Early Access,6,3.16,0,10,game,1,0,free
+2378900,The Coffin of Andy and Leyley,Kit9 Studio,11.99,0.9599787262332137,37605,Adventure|RPG|Early Access,3,3.15,0,10,game,1,0,10-20
+2322560,Love Is All Around,intiny,9.99,0.9328137523146229,36183,Adventure|Indie|RPG|Simulation|Strategy,5,3.14,0,11,game,0,0,5-10
+1150530,Wizard with a Gun,Galvanic Games,24.99,0.8031070584262073,2961,Action|Adventure|Indie,3,3.14,0,8,game,0,0,20-40
+2344520,Diablo IV,"Blizzard Entertainment, Inc.",49.99,0.7012072755072787,62786,Action|Adventure|Casual|Massively Multiplayer|RPG,5,3.14,17,24,game,0,1,40+
+1159830,Scene Investigators,EQ Studios,12.49,0.7466802860061287,979,Adventure|Indie,2,3.12,0,5,game,0,0,10-20
+1966720,Lethal Company,Zeekerss,9.99,0.969835787432588,412575,Action|Adventure|Indie|Early Access,4,3.12,0,8,game,1,0,5-10
+1989270,Slay the Princess — The Pristine Cut,Black Tabby Games,17.99,0.9646148393194707,33856,Adventure|Indie|RPG|Simulation,4,3.12,0,18,game,0,0,10-20
+2399830,ARK: Survival Ascended,"Studio Wildcard, Grove Street Games, Instinct Games",44.99,0.6048534470402752,111632,Action|Adventure|Indie|Massively Multiplayer|RPG|Early Access,6,3.12,0,17,game,1,0,40+
+949230,Cities: Skylines II,"Iceflake Studios, Colossal Order",49.99,0.5799581323382179,65922,Simulation,1,3.12,0,5,game,0,0,40+
+1119730,"Ranch Simulator: Build, Hunt, Farm",Toxic Dog,24.99,0.7916766038635822,41930,Simulation,1,3.09,0,9,game,0,0,20-40
+1562700,SANABI,WONDER POTION,14.99,0.9725499412455935,42550,Action|Adventure|Indie,3,3.08,0,4,game,0,0,10-20
+692890,Roboquest,RyseUp Studios,24.99,0.9525626482417242,19394,Action|Indie,2,3.08,0,16,game,0,0,20-40
+1158940,Blazing Sails,"Get Up Games, Iceberg Interactive",3.74,0.8704534718941899,8468,Action|Adventure|Casual|Indie,4,3.07,0,9,game,0,0,0-5
+1147130,Countryballs: Modern Ballfare,Mildly Professional,4.99,0.9497716894977168,219,Action|Indie|Simulation,3,3.07,0,12,game,0,0,0-5
+1158160,Coral Island,Stairway Games,29.99,0.8935183119953607,22417,Adventure|Casual|Indie|RPG|Simulation|Strategy,6,3.06,0,13,game,0,0,20-40
+1686940,Bopl Battle,Johan Grönvall,9.99,0.9729337625243687,22057,Action,1,3.06,0,16,game,0,0,5-10
+1170940,Outerstellar,Strange Horizons Ltd,0.0,0.7083333333333334,192,Action|Indie|Massively Multiplayer|Free To Play|Early Access,5,3.06,0,4,game,1,0,free
+2334730,Death Must Die,Realm Archive,6.99,0.8995060790273556,21056,Action|Casual|Indie|RPG|Early Access,5,3.06,0,9,game,1,0,5-10
+1948980,Hero's Adventure: Road to Passion,半瓶醋工作室（Half Amateur Studio）,17.99,0.8341386277782659,22766,Adventure|Indie|RPG|Simulation,4,3.06,0,6,game,0,0,10-20
+2415010,A Date with Death,Two and a Half Studios,0.0,0.979300499643112,15411,Indie|Simulation|Free To Play,3,3.0,0,3,game,0,0,free
+2551020,One-armed robber,Duhndal,0.0,0.9120121587146501,55269,Action|Indie|Simulation|Strategy|Free To Play,5,2.98,0,9,game,0,0,free
+1144200,Ready or Not,VOID Interactive,49.99,0.7992959044494415,271270,Action|Adventure|Indie,3,2.98,0,11,game,0,0,40+
+1190970,House Flipper 2,Frozen District,21.99,0.8768501387604071,17296,Casual|Indie|Simulation,3,2.98,0,20,game,0,0,20-40
+1141760,Westale: Peelgrimage,两把刷子工作室,4.99,0.6666666666666666,414,Action|Adventure|Indie,3,2.97,0,5,game,0,0,0-5
+2075070,KinitoPET,troy_en,5.99,0.9285714285714286,13720,Casual|Indie|Simulation,3,2.91,0,3,game,0,0,5-10
+1160750,Grim Clicker,EvilCharm Games,0.0,0.7793056033001031,2909,Indie|RPG|Free To Play,3,2.85,0,5,game,0,0,free
+1746030,Murders on the Yangtze River,OMEGAMES STUDIO,14.99,0.968274744452755,16044,Adventure|Indie|RPG,3,2.85,0,5,game,0,0,10-20
+881020,Granblue Fantasy: Relink,"Cygames, Inc.",38.99,0.8961605793903931,41699,Action|Adventure|RPG,3,2.85,0,10,game,0,0,20-40
+1166990,Kukoro: Stream chat games,HeyNau,4.99,0.9760869565217392,920,Casual|Indie,2,2.84,0,10,game,0,0,0-5
+850190,Goat Simulator 3,Coffee Stain North,29.99,0.9788440265486725,14464,Adventure|Casual|Simulation,3,2.81,0,17,game,0,0,20-40
+2273430,BlazBlue Entropy Effect,91Act,19.99,0.9433339739893651,31218,Action|Adventure|Indie,3,2.81,0,15,game,0,0,10-20
+1928980,Nightingale,Inflexion Games,29.99,0.658240187158825,15388,Action|Adventure|RPG|Early Access,4,2.8,0,10,game,1,0,20-40
+2379780,Balatro,LocalThunk,14.99,0.978248272244283,163941,Casual|Indie|Strategy,3,2.8,0,13,game,0,0,10-20
+899770,Last Epoch,Eleventh Hour Games,34.99,0.765473405593819,107297,Action|Adventure|Indie|RPG,4,2.79,0,16,game,0,0,20-40
+2707900,NIGHT-RUNNERS PROLOGUE,PLANET JEM,0.0,0.9479189365874918,22945,Racing|Simulation,2,2.79,0,6,game,0,0,free
+1159420,Robin Hood - Sherwood Builders,MeanAstronauts,29.99,0.6813397129186602,1045,Adventure|Indie|RPG,3,2.77,0,8,game,0,0,20-40
+1159090,Zoria: Age of Shattering,Tiny Trinket Games,24.99,0.7736185383244206,561,Adventure|Indie|RPG|Strategy,4,2.75,0,12,game,0,0,20-40
+1162470,IIslands of War,jwiggs,4.99,0.8264462809917356,121,Action|Adventure|Indie,3,2.74,0,2,game,0,0,0-5
+2420110,Horizon Forbidden West Complete Edition,"Guerrilla, Nixxes Software",59.99,0.8769713091392741,21052,Action|RPG,2,2.71,13,19,game,0,1,40+
+2429860,Living With Sister: Monochrome Fantasy,Inusuku,12.99,0.9091388864455977,11369,Indie,1,2.71,0,3,game,0,0,10-20
+1166140,Forbidden Art,AIXLAB,14.99,0.9,100,Action|Adventure|Indie,3,2.7,0,5,game,0,0,10-20
+2881650,Content Warning,"Zorro, Wilnyl, Philip, thePetHen, Skog",7.99,0.9293173126474816,73738,Action|Adventure|Indie,3,2.68,0,9,game,0,0,5-10
+2835570,Buckshot Roulette,Mike Klubnika,2.99,0.9509291061206517,113550,Action|Indie|Simulation,3,2.67,0,13,game,0,0,0-5
+2113850,Spirit City: Lofi Sessions,Mooncube Games,11.99,0.9758699517399034,15748,Casual|Indie|Simulation,3,2.66,0,6,game,0,0,10-20
+1168490,Rauniot,Act Normal Games,14.99,0.8541666666666666,144,Adventure|Indie,2,2.64,0,4,game,0,0,10-20
+934700,Dead Island 2,Dambuster Studios,49.99,0.7736146477506972,24741,Action|Adventure,2,2.63,18,18,game,0,1,40+
+2593370,The Hungry Lamb: Traveling in the Late Ming Dynasty,零创游戏(ZerocreationGame),9.99,0.9464902301259406,50103,Adventure|Indie|RPG,3,2.63,0,6,game,0,0,5-10
+2666510,Rusty's Retirement,Mister Morris Games,6.99,0.9676659528907923,14010,Casual|Indie|Simulation|Strategy,4,2.61,0,9,game,0,0,5-10
+1188930,Chrono Ark,Al Fine,24.99,0.9062009419152276,12740,Adventure|Indie|RPG|Strategy,4,2.6,0,7,game,0,0,20-40
+2479810,Gray Zone Warfare,"MADFINGER Games, a.s.",39.99,0.722905722974841,72340,Action|Massively Multiplayer|Simulation|Early Access,4,2.6,0,12,game,1,0,20-40
+2795000,The WereCleaner,Howlin' Hugs,0.0,0.9939340139073828,13518,Action|Casual|Indie|Strategy|Free To Play,5,2.58,0,4,game,0,0,free
+1177980,"Little Kitty, Big City",Double Dagger Studio,24.99,0.9670206819452208,10734,Adventure|Casual|Indie|Simulation,4,2.58,0,18,game,0,0,20-40
+813230,ANIMAL WELL,Billy Basso,24.99,0.9560832650950308,23203,Action|Adventure|Indie,3,2.58,0,10,game,0,0,20-40
+1154670,Die by the Blade,"Grindstone, Triple Hill Interactive, Toko Midori Games",19.99,0.5748031496062992,127,Action|Casual|Indie,3,2.56,0,15,game,0,0,10-20
+2215430,Ghost of Tsushima DIRECTOR'S CUT,"Sucker Punch Productions, Nixxes Software",59.99,0.9399661530239601,67362,Action|Adventure,2,2.56,17,27,game,0,1,40+
+867210,Songs of Conquest,Lavapotion,7.49,0.8553530751708428,12292,Adventure|RPG|Strategy,3,2.55,0,33,game,0,0,5-10
+463530,Empires of the Undergrowth,Slug Disco,7.49,0.9429838974696023,18258,Simulation|Strategy,2,2.5,0,6,game,0,0,5-10
+2406770,Bodycam,Reissad,33.32,0.8131422145820677,77369,Action|Indie|Massively Multiplayer|Simulation|Strategy|Early Access,6,2.5,0,12,game,1,0,20-40
+1859910,Legend of Mortal,Obb Studio Inc.,17.99,0.7867924528301887,34980,Adventure|Indie|RPG|Strategy,4,2.48,0,7,game,0,0,10-20
+1148350,The Powder Toy,The Powder Toy Team,0.0,0.9825,3200,Simulation,1,2.48,0,2,game,0,0,free
+2567870,Chained Together,"Anegar Games, Lab42",3.99,0.8977924747519885,55945,Adventure|Casual|Indie|Simulation,4,2.47,0,9,game,0,0,0-5
+629730,Blade and Sorcery,WarpFrog,29.99,0.9654773869346733,59700,Action|Adventure|Indie|RPG|Simulation,5,2.47,0,5,game,0,0,20-40
+784150,Workers & Resources: Soviet Republic,3Division,9.99,0.9135316587568005,25917,Simulation|Strategy,2,2.46,0,17,game,0,0,5-10
+2051620,Enlisted,Darkflow Software,0.0,0.8048761290068676,50819,Action|Massively Multiplayer|Free To Play,3,2.39,0,15,game,0,0,free
+251570,7 Days to Die,The Fun Pimps,44.99,0.8718891944337042,276737,Action|Adventure|Indie|RPG|Simulation|Strategy,6,2.37,0,20,game,0,0,40+
+494840,UBOAT,Deep Water Studio,29.99,0.8394438881614419,25966,Action|Indie|RPG|Simulation|Strategy,5,2.35,0,6,game,0,0,20-40
+2709570,Supermarket Together,DeadDevsTellNoLies,0.0,0.9432065085009986,102635,Casual|Indie|Simulation|Free To Play,4,2.33,0,7,game,0,0,free
+3107330,Nodebuster,Goblobin,2.99,0.9734304692521962,14001,Casual|Indie|Simulation|Strategy,4,2.32,0,4,game,0,0,0-5
+858210,Nova Drift,Chimeric,17.99,0.9568510442965343,13071,Action|Indie,2,2.32,0,6,game,0,0,10-20
+1040200,Crime Scene Cleaner,President Studio,29.99,0.9808949370097456,33656,Action|Simulation,2,2.31,0,5,game,0,0,20-40
+961200,Predecessor,Omeda Studios,0.0,0.7104901259695253,18179,Action|Indie|Massively Multiplayer|RPG|Strategy|Free To Play,6,2.3,0,13,game,0,0,free
+2358720,Black Myth: Wukong,Game Science,59.99,0.9636537385370785,886336,Action|Adventure|RPG,3,2.3,13,12,game,0,1,40+
+1621690,Core Keeper,Pugstorm,11.99,0.9292200546385009,51978,Action|Adventure|Indie|RPG|Simulation,5,2.28,0,7,game,0,0,10-20
+1934680,Age of Mythology: Retold,"World's Edge, Forgotten Empires, Tantalus Media, CaptureAge, Virtuos Games",29.99,0.9073188842994384,21547,Strategy,1,2.26,0,20,game,0,0,20-40
+2218750,Halls of Torment,Chasing Carrots,4.99,0.9530448717948717,31200,Action|Indie|RPG,3,2.2,0,10,game,0,0,0-5
+2475490,Mouthwashing,Wrong Organ,7.79,0.951045775747084,35237,Adventure|Indie,2,2.2,0,5,game,0,0,5-10
+986130,Shadows of Doubt,ColePowered Games,12.49,0.8241639697950378,14832,Action|Adventure|Indie|RPG,4,2.2,0,9,game,0,0,10-20
+2828860,The Forever Winter,Fun Dog Studios,29.99,0.6868227731864095,21780,Action|Early Access,2,2.2,0,6,game,1,0,20-40
+2071280,Ravenswatch,Passtech Games,19.99,0.799028293798228,17495,Action|Adventure,2,2.2,13,10,game,0,1,10-20
+1157740,Iron Meat,"Ivan Valeryevich Suvorov, Retroware",19.99,0.962037962037962,1001,Action,1,2.2,0,15,game,0,0,10-20
+2198150,Tiny Glade,Pounce Light,14.99,0.9727019498607242,23335,Casual|Indie|Simulation,3,2.2,0,13,game,0,0,10-20
+669330,Mechabellum,Game River,14.99,0.8419050680381442,18666,Indie|Strategy,2,2.2,0,15,game,0,0,10-20
+3097560,Liar's Bar,Curve Animation,6.99,0.8922240989845133,49139,Casual|Indie|Simulation|Strategy|Early Access,5,2.18,0,6,game,1,0,5-10
+1155650,Shady Knight,Alexey 'cptnsigh',19.99,0.9348066298342541,905,Action|Indie,2,2.16,0,9,game,0,0,10-20
+3146520,WEBFISHING,lamedeveloper,4.99,0.9723135821804577,57465,Casual|Indie|Massively Multiplayer,3,2.15,0,5,game,0,0,0-5
+2239150,Thronefall,"GrizzlyGames, Mythwright",12.99,0.9597754911131899,23518,Action|Indie|Strategy,3,2.15,0,13,game,0,0,10-20
+1171690,Wayfinder,Airship Syndicate,24.99,0.602993132467945,25191,Action|Adventure|RPG,3,2.13,0,14,game,0,0,20-40
+1782120,ZERO Sievert,CABO Studio,19.99,0.8488443028536569,14753,Action|Adventure|Indie,3,2.12,0,10,game,0,0,10-20
+2103140,Magicraft,Wave Games,15.99,0.9261456228407535,15341,Action|Adventure|Indie|RPG,4,2.1,0,7,game,0,0,10-20
+2248760,Car For Sale Simulator,Red Axe Games,16.99,0.7863945578231293,20580,Indie|Simulation,2,2.1,0,13,game,0,0,10-20
+1168690,HELLSEED: All Chapters,Profenix Studio SRLS,19.99,0.7378277153558053,267,Action|Adventure|Indie,3,2.1,0,8,game,0,0,10-20
+2768430,ATLYSS,Kiseff,9.99,0.9672484599589323,19480,Action|Adventure|Casual|Indie|RPG|Early Access,6,2.04,0,9,game,1,0,5-10
+555160,Pavlov,Vankrupt Games,24.99,0.8862327645411802,37858,Action|Indie,2,2.01,0,7,game,0,0,20-40
+333640,Caves of Qud,Freehold Games,29.99,0.9493110236220472,12192,Adventure|Indie|RPG|Strategy,4,2.0,0,12,game,0,0,20-40
+2767030,Marvel Rivals,NetEase Games,0.0,0.7489914909222578,430834,Action|Adventure|Casual|Massively Multiplayer|Racing|RPG|Strategy|Free To Play,8,2.0,0,14,game,0,0,free
+895400,Deadside,Bad Pixel,24.99,0.7677502876869966,34760,Action|Adventure|Indie|Massively Multiplayer,4,2.0,0,8,game,0,0,20-40
+1170720,Pocket Cars,Gen90Software,5.99,0.8771929824561403,114,Action|Indie|Racing,3,1.99,0,23,game,0,0,5-10
+2527500,MiSide,AIHASTO,11.99,0.9770155700976758,124084,Adventure|Indie|RPG|Simulation,4,1.99,0,3,game,0,0,10-20
+221680,Rocksmith 2014 Edition REMASTERED LEARN & PLAY,"Ubisoft - San Francisco, Ubisoft - Osaka",9.99,0.857976530288614,15765,Casual|Simulation,2,1.97,0,9,game,0,0,5-10
+516750,My Summer Car,Amistech Games,14.99,0.9490554771468895,110532,Indie|Racing|Simulation,3,1.91,0,6,game,0,0,10-20
+1142740,逃離地獄邊緣 - Escape from the cursed convent,Ais Kacang Studio,0.0,0.9212962962962963,216,Adventure|Indie|RPG|Free To Play|Design & Illustration,5,1.88,0,4,game,0,0,free
+2725260,ENDER MAGNOLIA: Bloom in the Mist,"Adglobe, Live Wire",24.99,0.9535505145261243,17589,Action|RPG,2,1.87,0,7,game,0,0,20-40
+1150090,Learning Factory,Luden.io,14.99,0.8451776649746193,394,Indie|Simulation|Strategy,3,1.86,0,22,game,0,0,10-20
+690830,Foundation,Polymorph Games,20.99,0.8670722947564119,23667,Indie|Simulation|Strategy,3,1.85,0,4,game,0,0,20-40
+3244220,A Game About Digging A Hole,DoubleBee,2.49,0.8895852919669905,19146,Adventure|Indie,2,1.83,0,5,game,0,0,0-5
+1239080,Door Kickers 2: Task Force North,KillHouse Games,24.99,0.9598635678591259,12607,Action|Indie|Simulation|Strategy,4,1.82,0,11,game,0,0,20-40
+3241660,R.E.P.O.,semiwork,9.99,0.961013628951923,359382,Action|Early Access,2,1.78,0,15,game,1,0,5-10
+3240220,Grand Theft Auto V Enhanced,Rockstar North,19.79,0.8495935627573623,243334,Action|Adventure|Racing,3,1.76,17,13,game,0,1,10-20
+3164500,Schedule I,TVGS,19.99,0.9781183169285362,296458,Action|Indie|Simulation|Strategy|Early Access,5,1.71,0,16,game,1,0,10-20
+2407270,AI LIMIT,Sense Games,22.74,0.9198594325876404,23334,Action|Adventure|Indie|RPG,4,1.7,0,8,game,0,0,20-40
+2456740,inZOI,inZOI Studio,39.99,0.7813424199562814,31108,Adventure|Casual|Simulation|Early Access,4,1.7,0,4,game,1,0,20-40
+2680010,The First Berserker: Khazan,Neople,59.99,0.8569319492502884,21675,Action|Adventure|RPG,3,1.7,17,7,game,0,1,40+
+3117820,Sultan's Game,Double Cross,24.99,0.9377028665284893,25571,Adventure|Indie|RPG|Simulation|Strategy,5,1.69,0,12,game,0,0,20-40
+2531310,The Last of Us Part II Remastered,"Naughty Dog LLC, Nixxes Software, Iron Galaxy Studios",49.99,0.9057586060348491,37648,Action|Adventure,2,1.68,17,21,game,0,1,40+
+2623190,The Elder Scrolls IV: Oblivion Remastered,"Bethesda Game Studios, Virtuos",49.99,0.7577492759619363,60425,RPG,1,1.63,17,13,game,0,1,40+
+394690,Tower Unite,PixelTail Games,19.99,0.8946336682185739,16324,Action|Adventure|Casual|Indie|Massively Multiplayer|Racing,6,1.63,0,25,game,0,0,10-20
+1062520,Dinkum,James Bendon,19.99,0.9238367873558584,24802,Adventure|Casual|Indie|RPG|Simulation,5,1.63,0,11,game,0,0,10-20
+1903340,Clair Obscur: Expedition 33,Sandfall Interactive,47.99,0.950163043186299,186147,Action|RPG,2,1.62,17,14,game,0,1,40+
+1161830,Age of Reforging: The Freelands,PersonaeGame Studio,19.49,0.710126582278481,2370,Adventure|Indie|RPG|Strategy,4,1.61,0,4,game,0,0,10-20
+1153410,JDM: Japanese Drift Master,Gaming Factory,34.99,0.7531089978054133,5468,Casual|Racing|Simulation|Sports,4,1.55,0,11,game,0,0,20-40
+1156060,Railroads & Catacombs,MadRails,11.99,0.728021978021978,364,Adventure|Indie|RPG|Strategy,4,1.5,0,2,game,0,0,10-20
+1172710,Dune: Awakening,Funcom,24.99,0.7292583909886214,69956,Action|Adventure|Massively Multiplayer|RPG,4,1.49,17,17,game,0,1,20-40
+2427700,Backpack Battles,PlayWithFurcifer,14.99,0.9107725788900979,19299,Strategy,1,1.48,0,10,game,0,0,10-20
+1147940,3dSen PC,Geod Studio,14.99,0.9130434782608695,529,Action|Adventure|Casual|Indie|Racing|RPG|Simulation|Sports|Strategy,9,1.47,0,15,game,0,0,10-20
+513710,SCUM,Gamepires,17.99,0.7460154758315747,99510,Action|Adventure|Indie|Massively Multiplayer,4,1.47,0,17,game,0,0,10-20
+2670630,Supermarket Simulator,Nokta Games,19.99,0.920825455269181,80392,Casual|Indie|Simulation,3,1.47,0,8,game,0,0,10-20
+2066020,Soulstone Survivors,Game Smithing Limited,8.99,0.9117284426292671,25954,Action|Indie|RPG,3,1.47,0,11,game,0,0,5-10
+1170570,The Drifter,"Powerhoof, Dave Lloyd",19.99,0.9753086419753086,4941,Adventure|Indie,2,1.39,0,13,game,0,0,10-20
+427410,Abiotic Factor,Deep Field Games,34.99,0.9594609896953913,44155,Action|Adventure|RPG|Simulation,4,1.38,0,23,game,0,0,20-40
+926990,WolfQuest: Anniversary Edition,eduweb,29.99,0.975548060708263,11860,Action|RPG|Simulation,3,1.38,0,8,game,0,0,20-40
+1850740,Ghost Watchers,Renderise,14.99,0.867229650480882,12789,Adventure,1,1.37,0,8,game,0,0,10-20
+1211020,Wobbly Life,RubberBandGames,24.99,0.9722977119312702,34221,Action|Adventure|Casual|Indie|Simulation,5,1.22,0,15,game,0,0,20-40
+2321470,Deep Rock Galactic: Survivor,Funday Games,6.49,0.8613909790417889,47046,Action,1,1.22,0,15,game,0,0,5-10
+2634950,Tokyo Xtreme Racer,"Genki Co., Ltd.",49.99,0.9333462008621244,15543,Racing|RPG,2,1.2,0,11,game,0,0,40+
+1169040,Necesse,Fair Games ApS,9.74,0.9298890042322128,25046,Action|Adventure|Indie|RPG,4,1.14,0,20,game,0,0,5-10
+1943950,Escape the Backrooms,"Fancy Games, Blackbird Interactive",9.99,0.899272414058725,142801,Action|Indie,2,1.12,0,13,game,0,0,5-10
+1159690,Voidtrain,HypeTrain Digital,14.99,0.7320488405959449,8927,Action|Adventure|Indie|RPG|Simulation,5,1.08,0,10,game,0,0,10-20
+1156360,Peaceful Days,Nhat Nguyen,8.99,0.8492063492063492,252,Casual|Indie|RPG|Simulation,4,1.08,0,11,game,0,0,5-10
+1141550,CUCKOLD SIMULATOR: Life as a Beta Male Cuck,Team SNEED,4.99,0.9329446064139941,1715,Action|Adventure|Casual|Indie|Simulation,5,1.06,0,5,game,0,0,0-5
+2780980,LOCKDOWN Protocol,Mirage Creative Lab,9.99,0.8594047619047619,16800,Action|Casual|Indie|Strategy,4,1.05,0,7,game,0,0,5-10
+1151380,Cowboy Life Simulator,Odd Qubit,18.99,0.8788135593220339,1180,Action|Adventure|Casual|RPG|Simulation|Early Access,6,1.03,0,9,game,1,0,10-20
+1583320,Pro Soccer Online,Skywall Studios LLC,4.99,0.8210277613703485,23702,Sports,1,1.0,0,5,game,0,0,0-5
+686060,Mewgenics,"Edmund McMillen, Tyler Glaiel",20.99,0.9221684968442617,66387,Adventure|Indie|RPG|Simulation|Strategy,5,0.82,0,17,game,0,0,20-40
+1062090,Timberborn,Mechanistry,24.49,0.9610879589672774,40553,Indie|Simulation|Strategy,3,0.74,0,15,game,0,0,20-40
+1029780,Going Medieval,Foxy Voxel,29.99,0.8891304347826087,17480,Indie|RPG|Simulation|Strategy,4,0.73,0,13,game,0,0,20-40
+2646460,Soulmask,CampFire Studio,17.99,0.7684822845055527,18910,Adventure|Indie|RPG|Simulation,4,0.66,0,13,game,0,0,10-20
+2162800,shapez 2 - Factory,tobspr Games,14.99,0.9705063626723224,15088,Casual|Indie|Simulation|Strategy,4,0.62,0,16,game,0,0,10-20
+1118520,Paralives,Alex Massé and team,39.99,0.896310750102101,22037,Simulation|Early Access,2,0.54,0,12,game,1,0,20-40
+838350,The Scroll of Taiwu : Beyond The Dome,ConchShip Games,29.99,0.6579653231885837,57041,Adventure|Casual|Indie|RPG|Strategy,5,0.48,0,5,game,0,0,20-40
+450540,"Hot Dogs, Horseshoes & Hand Grenades",RUST LTD.,17.99,0.9705506307534947,23464,Action|Simulation,2,0.43,0,5,game,0,0,10-20
+1623730,Palworld,Pocketpair,20.99,0.947542570286704,431874,Action|Adventure|Indie|RPG,4,0.41,0,15,game,0,0,20-40
+16900,GROUND BRANCH,"BlackFoot Studios, MicroProse Software",29.99,0.836732907292305,22846,Action|Indie|Simulation,3,0.39,0,9,game,0,0,20-40
+387990,Scrap Mechanic,Axolot Games,28.99,0.9214567439697346,111811,Action|Adventure|Indie|Simulation,4,0.37,0,8,game,0,0,20-40
+1165870,Mahou Arms,Dischan Media,39.99,0.7310664605873262,647,Action|Adventure,2,0.36,0,11,game,0,0,20-40
+2142790,Fields of Mistria,NPC Studio,13.99,0.9715575978450325,37866,Indie|RPG|Simulation,3,0.34,0,7,game,0,0,10-20
+2163330,Yet Another Zombie Survivors,Awesome Games Studio,14.99,0.9192363248131633,15923,Action|Casual|Indie|RPG,4,0.3,0,18,game,0,0,10-20
+1148130,Divinum,Sigil Games,14.99,0.8611521418020679,677,Action|Adventure|Indie|RPG,4,0.28,0,15,game,0,0,10-20
+1142040,For Stella,内购人生PABL,9.99,0.8040540540540541,148,Indie,1,0.28,0,22,game,0,0,5-10
+1160490,Master Of Pottery,AZGames,5.99,0.9702021993614757,2819,Casual|Indie|Simulation,3,0.24,0,5,game,0,0,5-10
+892970,Valheim,Iron Gate AB,29.99,0.9382159978561007,503755,Action|Adventure|Indie|RPG,4,0.24,0,19,game,0,0,20-40
+3070070,TCG Card Shop Simulator,OPNeon Games,19.99,0.9639893010266294,50846,Simulation,1,0.23,0,12,game,0,0,10-20
+2124120,SULFUR,Perfect Random,23.99,0.8851341225835456,13346,Action|Adventure|Indie|RPG|Simulation,5,0.11,0,7,game,0,0,20-40
+4348910,Probably Stolen - Cyberpunk Shopkeeper Sim,Questing Goose Studio,19.99,0.9519698755059173,39038,Indie|RPG|Simulation|Strategy,4,0.11,0,10,game,0,0,10-20
+4115450,Phantom Blade Zero,S-GAME Studio,59.99,0.9578801572712419,156672,Action|RPG,2,0.11,0,16,game,0,0,40+
+1799840,Queen's Domain,Freshly Baked Games LLC,19.99,0.9671963750079775,15669,Action|Adventure|Indie|RPG,4,0.1,0,9,game,0,0,10-20
+4262460,ROB RUN,Kefir,0.0,0.5012522012540293,164111,Action|Massively Multiplayer|RPG|Simulation|Free To Play|Early Access,6,0.09,0,9,game,1,0,free
+4423270,Takeover 2, Pelikan13,19.99,0.8394160583941606,274,Action|Casual|Indie,3,0.08,0,21,game,0,0,10-20
+4077320,Cardaire: Eternal Aces,aeiou,11.99,0.9565217391304348,161,RPG,1,0.08,0,15,game,0,0,10-20
+3826290,组长！怨念请查收！,"神经传达室, 鸬鹚鱼塘",8.99,0.5316606929510155,837,Adventure|Indie|RPG,3,0.08,0,2,game,0,0,5-10
+4088360,Funeral for the Sun,Nicolás G. Cid Delgado,19.99,0.9980750721847931,1039,Adventure|Indie,2,0.08,0,10,game,0,0,10-20
+4402200,Project Tomorrow,Advance Nine,6.99,0.9426751592356688,314,Strategy|Early Access,2,0.08,0,13,game,1,0,5-10
+3895080,Motorcycle Ride: Infinity,Blightcore Studio,5.99,0.7830188679245284,106,Indie|Racing|Simulation,3,0.08,0,10,game,0,0,5-10
+3936340,Hell Wait,Mondbekker,14.99,0.9391304347826087,115,Casual|Indie|Strategy,3,0.08,0,10,game,0,0,10-20
+3629430,DREADMOOR,Dream Dock,19.99,0.8662247664959325,3319,Action|Adventure|Indie|RPG|Simulation|Early Access,6,0.08,0,12,game,1,0,10-20
+5160800,Find The Needle,Needless Games,14.99,0.8629825889477668,1321,Casual|Indie|Simulation|Early Access,4,0.08,0,4,game,1,0,10-20
+2670430,Dashoot: ABYA's Adventure,Pone Games,7.99,1.0,274,Action|Adventure|Indie|Racing|RPG|Early Access,6,0.08,0,8,game,1,0,5-10
+4559930,Oboro no Ichi,TheLaba,12.99,0.9801699716713881,353,Casual|Indie|Simulation|Early Access,4,0.08,0,14,game,1,0,10-20
+2950410,Gear Up Einstein!,No Deadlines,14.79,0.943089430894309,123,Indie|Strategy|Early Access,3,0.08,0,18,game,1,0,10-20
+5131440,KESSLER: Orbital Incremental,Periapsis Works,5.99,0.8909090909090909,110,Casual|Indie|Simulation|Strategy,4,0.08,0,8,game,0,0,5-10
+2378230,Neo Junk City,Starblade Games,19.99,0.9912280701754386,456,Action|Adventure|Indie|RPG,4,0.08,0,14,game,0,0,10-20
+5064170,Go Next!,Mixidev,14.99,0.9149888143176734,447,Action|Adventure|Indie,3,0.08,0,23,game,0,0,10-20
+5175310,Worst Class Ever,Funcore Games,6.99,0.9587608906098741,5165,Action|Adventure|Casual|Indie|Simulation,5,0.08,0,13,game,0,0,5-10
+1876930,Saloon Simulator,Glivi Games S.A.,18.99,0.8694362017804155,1011,Simulation,1,0.08,0,5,game,0,0,10-20
+3499520,Piano Glow,TheAlanski,24.99,0.9682758620689655,725,Casual|Indie|Simulation|Animation & Modeling|Audio Production|Video Production,6,0.08,0,14,game,0,0,20-40
+4576490,Casualties: Unknown,Orsoniks,22.99,0.981050305914344,11768,Action|Adventure|Simulation,3,0.08,0,2,game,0,0,20-40
+5118500,Safari-TV,"Mercy Games, stre1itzia",7.99,0.7454128440366973,436,Action|Adventure|Indie|Early Access,4,0.08,0,6,game,1,0,5-10
+2638080,Annihilated,Death Kumiai,16.99,0.9543672014260249,2805,Indie|RPG,2,0.08,0,9,game,0,0,10-20
+263200,Signs of Life,Sweet Dog Studios,14.99,0.7776365946632783,787,Action|Adventure|Casual|Indie|RPG,5,0.08,0,11,game,0,0,10-20
+5455340,Punch The Walls,BoomGames,2.99,0.9038461538461539,884,Casual|Indie|Simulation,3,0.08,0,16,game,0,0,0-5
+5088960,DISK-Y,"びぶ/viv, ※",1.99,0.9285714285714286,140,Adventure|Indie,2,0.08,0,3,game,0,0,0-5
+5367010,ROK Reserve Force,Round4 Games,15.0,0.9,100,Action|Indie|Simulation|Early Access,4,0.08,0,4,game,1,0,10-20
+5182720,Waifu Curator,Don Pachi,5.99,0.775609756097561,205,Casual|Indie|Simulation,3,0.08,0,11,game,0,0,5-10
+4602120,500 FINGER FILLET,DEADBODY Games,4.99,0.974025974025974,154,Indie,1,0.07,0,7,game,0,0,0-5
+2423290,Handmancers,58BLADES,19.99,0.8925619834710744,121,Indie|RPG|Strategy,3,0.07,0,15,game,0,0,10-20
+5051080,We Steal From Old People: The Game,One Big Sip,11.99,0.9115281501340483,373,Action|Casual|Indie,3,0.07,0,11,game,0,0,10-20
+2991650,DAWN AEROWAR,"Jose Pavli, Neiwa Interactive",14.99,0.7463235294117647,272,Adventure|Indie,2,0.07,0,4,game,0,0,10-20
+2847780,Nocturnal 2,Sunnyside Games,8.99,0.8808290155440415,193,Action|Adventure|Indie,3,0.07,0,17,game,0,0,5-10
+2450350,Fat Goblins,"Koda Games, LLC",14.99,0.935672514619883,171,Action|Casual|Indie|Early Access,4,0.07,0,11,game,1,0,10-20
+5019800,System Arrival,ANLI GAMES,14.99,0.7569444444444444,144,Action|Adventure|Indie|RPG|Early Access,5,0.07,0,16,game,1,0,10-20
+3687090,Dice Hoarder,DieCorp Games,5.99,0.9718889269797737,2917,Casual|Indie,2,0.07,0,12,game,0,0,5-10
+4521650,Farm & Feast,dummy dino,14.99,0.9374416433239963,1071,Casual|Indie|Simulation|Early Access,4,0.07,0,12,game,1,0,10-20
+3218570,TANUKI: Pon's Summer,Denkiworks,19.99,0.932806324110672,253,Casual|Indie|Simulation,3,0.07,0,11,game,0,0,10-20
+2174510,Backseat Champions,f13rce,14.99,0.8699551569506726,223,Racing|Simulation|Strategy|Early Access,4,0.07,0,32,game,1,0,10-20
+5135440,DPS: Desktop Pension Squad,detailgames,0.0,0.7157157157157157,1998,Casual|Indie|RPG|Free To Play|Early Access,5,0.07,0,7,game,1,0,free
+4459590,Slotbound,Optima Arch,9.99,0.8279789719626168,3424,Indie|Strategy,2,0.07,0,14,game,0,0,5-10
+2280360,Scarecrow: 90s Crime Story,ChillouT Studio,11.99,0.9725738396624473,1422,Action|Adventure|Casual|Indie,4,0.07,0,11,game,0,0,10-20
+4304060,SONIC PICO PARK,TECOPARK,9.99,0.9594594594594594,370,Action|Casual|Indie,3,0.07,0,16,game,0,0,5-10
+4390080,Bottled by Bears,monoii studio,9.99,0.9899328859060402,298,Casual|Indie|Simulation,3,0.07,0,14,game,0,0,5-10
+4218360,Wall World Strategy,Alawar,19.99,0.7126436781609196,261,Simulation|Strategy,2,0.07,0,7,game,0,0,10-20
+4493130,Ski-E-O! Ski Resort Tycoon,Falling Damage Games,19.99,0.9727095516569201,1026,Simulation|Strategy|Early Access,3,0.07,0,18,game,1,0,10-20
+3504050,Hillthorn,"Fool Moon, Finnegan Motors",14.99,0.9197530864197531,324,Adventure|Indie,2,0.07,0,19,game,0,0,10-20
+3850230,99Day Survival Guide,"塔克工作室, DARK STUDIO",11.99,0.7881773399014779,203,Action|Adventure|Indie,3,0.07,0,12,game,0,0,10-20
+4463520,Moomin: Midsummer Madness,Crossbridge Game Studios,19.99,0.9444444444444444,108,Adventure|Casual|Indie,3,0.07,0,6,game,0,0,10-20
+4408320,BATTLE BEARS GOLD,SkyVu,6.99,0.8755760368663594,217,Action,1,0.07,0,7,game,0,0,5-10
+2287150,Revenge of the Mage,SinginGiant,9.99,0.7219251336898396,187,Action|Casual|Indie|RPG,4,0.07,0,3,game,0,0,5-10
+5211290,GroundInFlames,VasyliyBritva,11.99,0.8692307692307693,260,Strategy|Early Access,2,0.07,0,7,game,1,0,10-20
+3816120,Re2 I Rise Alone,Proudmate Entertainment,8.99,0.9512195121951219,2706,Casual|RPG|Simulation|Strategy,4,0.07,0,5,game,0,0,5-10
+3285880,MONOMOON,Gentle Giant,11.99,0.9855635757912271,3602,Adventure|Indie,2,0.07,0,12,game,0,0,10-20
+5446260,Lestvitsa,Good Games,0.0,0.7003610108303249,277,Indie|RPG|Free To Play,3,0.07,0,3,game,0,0,free
+4399360,时光餐厅,怀旧游戏小东,0.0,0.9952830188679245,212,Casual|Simulation|Free To Play,3,0.07,0,11,game,0,0,free
+2660460,Aviassembly,Jelle Booij,9.99,0.9642228739002933,10230,Casual|Simulation,2,0.07,0,3,game,0,0,5-10
+3014860,Icy Tower,"Johan Peitz, Anders Svensson",9.99,0.9330628803245437,493,Indie,1,0.07,0,9,game,0,0,5-10
+5094930,Armory Keeper,Veteran Cat,4.99,0.8010752688172043,186,Casual|Indie|Simulation,3,0.07,0,16,game,0,0,0-5
+5186400,687 Days on Mars - First Steps,"Games Incubator, Frozen Cave Studio",0.0,0.8636363636363636,132,Casual|Indie|Simulation|Free To Play,4,0.07,0,2,game,0,0,free
+3499790,Ashes of the Singularity II,Oxide Games,39.99,0.6645367412140575,626,Simulation|Strategy,2,0.07,0,18,game,0,0,20-40
+2498890,BOOM! Buster,TALLGLASS,7.99,0.8894601542416453,389,Action|Casual|Indie|Strategy,4,0.07,0,18,game,0,0,5-10
+5105650,"Love, Death & My Daughter","Tourniquet, Geism",0.0,0.9924242424242424,528,Adventure|RPG|Simulation|Free To Play,4,0.07,0,7,game,0,0,free
+2784470,9 Kings,Sad Socket,19.99,0.9275188690547502,25041,RPG|Strategy,2,0.07,0,25,game,0,0,10-20
+4045480,Drawquarium,byKaleb,11.99,0.9893364928909952,844,Simulation,1,0.07,0,7,game,0,0,10-20
+2826790,Stormforge,Roboto Games,19.99,0.8722044728434505,313,Action|Adventure|Indie|RPG|Strategy|Early Access,6,0.07,0,20,game,1,0,10-20
+4574820,Rejected Draft,Kuzzi,12.99,0.7818181818181819,330,Casual|Indie|RPG|Simulation|Strategy|Early Access,6,0.07,0,15,game,1,0,10-20
+2624080,MycoRelic,Sandy Dingo Games,19.99,0.8819444444444444,288,Action|Adventure|Indie|RPG,4,0.07,0,13,game,0,0,10-20
+2860490,Warota: I Live Next to The Demon King's Castle LOL,"One or Eight, Team EARTHWARS",24.99,0.9466950959488273,469,Action|Indie|RPG|Early Access,4,0.07,0,11,game,1,0,20-40
+5217440,FailRooms,"Leonn Camayo, Andes Interactive",4.99,0.8559782608695652,368,Adventure|Indie,2,0.07,0,7,game,0,0,0-5
+2418490,Trakonius,Edvar Studio,9.99,0.8214285714285714,392,Action|Indie,2,0.07,0,5,game,0,0,5-10
+4599880,Grandma Left Me A Building,Overbaked Studio,9.99,0.6890243902439024,164,Casual|Indie|Simulation,3,0.07,0,9,game,0,0,5-10
+3810510,DERELIKT,Visuwyg,19.99,0.8624708624708625,429,Action|Adventure|Indie,3,0.07,0,8,game,0,0,10-20
+4593380,Ikemen Big Bang: A Dating Game About Potentially Hot Guys,Mikimaki,4.99,0.9728506787330317,221,Adventure|Casual|Indie,3,0.06,0,9,game,0,0,0-5
+2321960,Spirit Crossing,Spry Fox,29.99,0.8442906574394463,578,Adventure|Casual|Indie|Massively Multiplayer|RPG|Simulation,6,0.06,0,12,game,0,0,20-40
+4171850,Trees Hate You,Tykenn,7.99,0.921161825726141,723,Adventure|Indie,2,0.06,0,11,game,0,0,5-10
+4268590,Func Key,One Bit Bean,9.99,0.972972972972973,148,Strategy,1,0.06,0,8,game,0,0,5-10
+2483700,HARMA,IndirectShine,12.99,0.970873786407767,309,Indie|Strategy|Early Access,3,0.06,0,7,game,1,0,10-20
+3916430,771: Smile and work,"Admia, nagggets, 1ne2wozzz, POS, ranwoG, Nikitosik52, MrGD",5.99,0.803921568627451,102,Indie,1,0.06,0,7,game,0,0,5-10
+4528040,Sol One,yeetgench,13.99,0.8017751479289941,338,Action|Adventure|Indie|Simulation|Early Access,5,0.06,0,6,game,1,0,10-20
+4444800,Obey Me! Sinner's Choice: Lucifer,Frontwing,29.99,0.9646365422396856,509,Adventure,1,0.06,0,11,game,0,0,20-40
+4178790,Clicky Islands,Karrot Games,9.99,0.8918128654970761,342,Casual|Strategy,2,0.06,0,10,game,0,0,5-10
+3595710,ScopeCreep,Foolbox Studio,5.99,0.9285714285714286,224,Action|Simulation|Strategy,3,0.06,0,10,game,0,0,5-10
+4604010,BEAST,Parrot Studios,0.0,0.544,125,Simulation|Strategy|Free To Play,3,0.06,0,5,game,0,0,free
+4066520,Trust Your Gut,Mishleto,9.99,0.9393063583815029,346,Indie|Simulation|Strategy,3,0.05,0,15,game,0,0,5-10
+1866300,Dawn Apart,Industrial Technology and Witchcraft,19.99,0.6545454545454545,275,Simulation|Strategy,2,0.05,0,7,game,0,0,10-20
+4349140,Traveloot,Fluffy Lotus,3.99,0.9529411764705882,170,Casual|Indie|Strategy,3,0.05,0,15,game,0,0,0-5
+4437450,Nekopara Sekai Connect,GOOD SMILE COMPANY,0.0,0.6789366053169734,489,Adventure|RPG|Free To Play,3,0.05,0,5,game,0,0,free
+4259360,Milki Delivery,"Blibloop, Doot",6.99,0.9973821989528796,1528,Adventure|Casual|Indie|Simulation,4,0.05,0,9,game,0,0,5-10
+3739580,KORRIDOR,TinyToad,7.99,0.8281938325991189,908,Action|Indie,2,0.05,0,13,game,0,0,5-10
+4018330,Lord of Undead,Megame LLC,19.99,0.8134328358208955,402,Action|Adventure|Indie|RPG|Early Access,5,0.05,0,15,game,1,0,10-20
+3724300,Toto's Journey,Hanuman Games,19.99,0.7017543859649122,114,Action|Adventure|Casual|Indie,4,0.05,0,12,game,0,0,10-20
+1170230,Below the Stone,Strollart,14.99,0.8137931034482758,435,Action|Adventure|Indie|RPG|Simulation|Sports,6,0.05,0,7,game,0,0,10-20
+3218350,Melvor Idle 2: A RuneScape Adventure,Games by Malcs,14.99,0.9548742679986221,2903,Casual|Indie|RPG|Early Access,4,0.05,0,3,game,1,0,10-20
+3220460,Lucky Scoop, Mongrels Team,3.49,0.832,125,Casual,1,0.04,0,11,game,0,0,0-5
+1520340,Astario,Ondřej Hroch,14.99,0.6972477064220184,109,Adventure|Indie|Simulation|Early Access,4,0.04,0,2,game,1,0,10-20
+3333850,Arkheron,Bonfire Studios,24.99,0.8381877022653722,309,Action|Early Access,2,0.03,0,12,game,1,0,20-40
+3456950,Pixel Gun 2,Cubic Games Studio,0.0,0.3443478260869565,575,Action|Adventure|Massively Multiplayer|Free To Play,4,0.03,0,15,game,0,0,free
+3498700,Appulse,Le Rado,10.39,0.8952380952380953,105,Action|Indie,2,0.03,0,6,game,0,0,10-20
+3376860,The Retrospection Of Tomorrow,Cherish Fan,11.99,1.0,127,Adventure|Indie|RPG,3,0.03,0,10,game,0,0,10-20
+1647220,"Once,in Times of Chaos",GREAT FISH INTERACTIVE,10.49,0.9568221070811744,1737,Adventure|Indie|RPG,3,0.02,0,9,game,0,0,10-20
+1173510,XSOverlay,Xiexe,9.99,0.8494773519163763,1435,Utilities,1,0.02,0,3,game,0,0,5-10
